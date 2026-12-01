@@ -1,6 +1,6 @@
 extends Node2D
 
-const BIRD_SCENE: PackedScene = preload("res://bird.tscn")
+const OBSTACLE_SCENE: PackedScene = preload("res://obstacle.tscn")
 
 @onready var player: Node2D = $"Plen Body 2D"
 @onready var game_over_ui: CanvasLayer = $GameOverUI
@@ -74,7 +74,7 @@ func _spawn_bird() -> void:
 	if game_over:
 		return
 
-	var bird := BIRD_SCENE.instantiate() as Area2D
+	var bird := OBSTACLE_SCENE.instantiate() as Area2D
 	add_child(bird)
 
 	# Spawn ahead of the player, at a slightly varied height.

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bb6doyrrn1fmf"]
+
+[ext_resource type="Texture2D" uid="uid://btg2y3u5ke2ae" path="res://ground.png" id="1_yh8r4"]
+
+[node name="Ground" type="Parallax2D" unique_id=1171236694]
+scroll_scale = Vector2(1.3, 1)
+scroll_offset = Vector2(1292, 254)
+repeat_size = Vector2(1152, 0)
+repeat_times = 2
+
+[node name="Ground" type="Sprite2D" parent="." unique_id=536089321]
+position = Vector2(1588.0001, 79.999985)
+scale = Vector2(0.36109376, 0.35979164)
+texture = ExtResource("1_yh8r4")

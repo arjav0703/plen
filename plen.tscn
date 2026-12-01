@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bhqjfy2f335fd"]
+
+[ext_resource type="Script" uid="uid://dkvair10h1ui8" path="res://plen script.gd" id="1_siear"]
+[ext_resource type="Script" uid="uid://pl10w0oturxq" path="res://camera_2d.gd" id="2_ibpl4"]
+[ext_resource type="Texture2D" uid="uid://0s57n6yr4hu8" path="res://plen1.png" id="3_xdc01"]
+[ext_resource type="Texture2D" uid="uid://c2bwf2gey0xh4" path="res://plen2.png" id="4_hkapx"]
+[ext_resource type="Texture2D" uid="uid://cxgps1x5f7ej1" path="res://plen3.png" id="5_c62rk"]
+[ext_resource type="Texture2D" uid="uid://bn61q8166piod" path="res://plen4.png" id="6_o5rs1"]
+[ext_resource type="AudioStream" uid="uid://o5fd1pl67otm" path="res://dragon-studio-winter-wind-402331.mp3" id="7_i5aha"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2bj2m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_xdc01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hkapx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_c62rk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_o5rs1")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2bj2m"]
+radius = 14.0
+height = 130.0
+
+[node name="Plen Body 2D" type="CharacterBody2D" unique_id=1033843831]
+script = ExtResource("1_siear")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1846223010]
+position = Vector2(578, 319)
+limit_enabled = false
+position_smoothing_enabled = true
+position_smoothing_speed = 2.0
+rotation_smoothing_enabled = true
+script = ExtResource("2_ibpl4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1816230469]
+position = Vector2(177, 272.00003)
+scale = Vector2(0.08847222, 0.071248844)
+sprite_frames = SubResource("SpriteFrames_2bj2m")
+frame_progress = 0.47152403
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=97876313]
+position = Vector2(169, 272)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_2bj2m")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1153173618]
+stream = ExtResource("7_i5aha")
+autoplay = true

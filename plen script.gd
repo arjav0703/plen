@@ -1,4 +1,4 @@
-										 `12345										6`q```````````````````q```````````````````````````````````````````````````````````w  extends CharacterBody2D
+extends CharacterBody2D
 
 @onready var _animated_sprite = $AnimatedSprite2D
 

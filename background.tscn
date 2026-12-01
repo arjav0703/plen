@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cfuk2mywfw2ja"]
+
+[ext_resource type="Texture2D" uid="uid://c84ytb7685gpu" path="res://sky.png" id="1_gr5xt"]
+[ext_resource type="Script" uid="uid://cs5wfwideev6h" path="res://background.gd" id="1_xehqc"]
+[ext_resource type="Texture2D" uid="uid://b4wqnkl2d2grf" path="res://cyberpunkparallax.png" id="3_xehqc"]
+[ext_resource type="Script" uid="uid://cs7te24gwbbvi" path="res://sky.gd" id="4_splo0"]
+
+[node name="Background" type="Parallax2D" unique_id=1148106030]
+scroll_scale = Vector2(0.5, 1)
+repeat_size = Vector2(1156, 0)
+repeat_times = 2
+script = ExtResource("1_xehqc")
+
+[node name="Cyberpunk" type="Sprite2D" parent="." unique_id=221431758]
+position = Vector2(580.49994, 326)
+scale = Vector2(0.25152177, 0.26907632)
+texture = ExtResource("3_xehqc")
+
+[node name="Sky" type="Sprite2D" parent="." unique_id=761768509]
+position = Vector2(575, 328)
+scale = Vector2(0.3623611, 0.36722225)
+texture = ExtResource("1_gr5xt")
+script = ExtResource("4_splo0")
