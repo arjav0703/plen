@@ -1,13 +1,19 @@
 extends Area2D
 
 
-@onready var _animated_sprite = $AnimatedSprite2D
+@onready var bird_sprite = $"Bird Sprite"
+@onready var cyberplen_sprite = $"Cyberplen"
+
+
 const SPEED = 300.0
 
-
-
 func _ready() -> void:
-	_animated_sprite.play("default")
+	if Global.gametheme == Global.GameTheme.SKY:
+		bird_sprite.play("default")
+		cyberplen_sprite.visible = false
+	else:
+		cyberplen_sprite.play("default")
+		bird_sprite.visible = false
 
 
 @export var speed: float = 240.0

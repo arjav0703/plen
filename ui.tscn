@@ -46,11 +46,18 @@ text = "Cyberpunk"
 script = ExtResource("3_nltto")
 
 [node name="Label" type="Label" parent="." unique_id=1232209513]
-offset_left = 379.0
-offset_top = 372.0
-offset_right = 795.6666
-offset_bottom = 447.0
+offset_left = 378.0
+offset_top = 356.0
+offset_right = 794.6666
+offset_bottom = 431.0
 text = "Use arrow keys to navigate
 
 Pick Your Theme"
 horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1900436383]
+offset_left = 500.0
+offset_top = 503.0
+offset_right = 663.0
+offset_bottom = 533.0
+text = "Press ENTER to begin"
