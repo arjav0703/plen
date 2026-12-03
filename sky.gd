@@ -12,5 +12,6 @@ func update_sprite(gametheme: Global.GameTheme):
 		texture = cyberpunk_texture
 
 
-func _physics_process(delta: float) -> void:
+func _ready() -> void:
+	Global.theme_changed.connect(update_sprite)
 	update_sprite(Global.gametheme)

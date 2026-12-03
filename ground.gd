@@ -8,5 +8,6 @@ func update_sprite(gametheme: Global.GameTheme):
 		visible = false
 
 
-func _physics_process(delta: float) -> void:
+func _ready() -> void:
+	Global.theme_changed.connect(update_sprite)
 	update_sprite(Global.gametheme)
