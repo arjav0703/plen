@@ -13,8 +13,8 @@ const OBSTACLE_SCENE: PackedScene = preload("res://obstacle.tscn")
 @export var max_spawn_interval: float = 2.0
 
 @onready var welcome_ui: CanvasLayer = $WelcomeUI
-
-var game_started := false
+@onready var start_btn: TextureButton = $WelcomeUI/StartBtn
+var game_started = Global.game_started
 var intro_playing := false
 var spawn_timer: Timer
 var game_over := false
@@ -29,7 +29,7 @@ func _ready() -> void:
 	welcome_ui.show()
 	game_over_ui.hide()
 
-	welcome_ui.start_requested.connect(_start_game)
+	start_btn.start_requested.connect(_start_game)
 
 	restart_button.pressed.connect(_restart_game)
 

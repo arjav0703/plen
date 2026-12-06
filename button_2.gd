@@ -1,4 +1,4 @@
-extends Button
+extends TextureButton
 
 func _ready() -> void:
 	pressed.connect(_on_button_pressed)

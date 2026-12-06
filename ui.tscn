@@ -5,7 +5,13 @@
 [ext_resource type="Script" uid="uid://6i7kqtsk4vk1" path="res://button.gd" id="2_nltto"]
 [ext_resource type="Script" uid="uid://bft7hj8njl0pr" path="res://button_2.gd" id="3_nltto"]
 [ext_resource type="Texture2D" uid="uid://d2s5del65u0io" path="res://cyberpunk.png" id="5_n5ude"]
+[ext_resource type="Texture2D" uid="uid://dqgnaxjc5uxga" path="res://cyberbtn.png" id="6_waa4j"]
 [ext_resource type="Script" uid="uid://cqeg5xgn2gbkd" path="res://cyberpunk_bg.gd" id="6_y4yjw"]
+[ext_resource type="Texture2D" uid="uid://0k6crs3cse3i" path="res://startbtn.png" id="8_ok7cu"]
+[ext_resource type="Script" uid="uid://cykay88yaj5mt" path="res://startbtn.gd" id="9_ok7cu"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_irxef"]
+load_path = "res://.godot/imported/skybtn.png-d9a4122552ae997edc4e4a3474bd8f44.ctex"
 
 [node name="WelcomeUI" type="CanvasLayer" unique_id=1615274765]
 script = ExtResource("1_m6e0p")
@@ -28,21 +34,25 @@ scale = Vector2(0.19987641, 0.19987646)
 texture = ExtResource("5_n5ude")
 script = ExtResource("6_y4yjw")
 
-[node name="Button" type="Button" parent="." unique_id=1204745253]
-offset_left = 452.0
-offset_top = 454.0
-offset_right = 536.0
-offset_bottom = 485.0
+[node name="Button" type="TextureButton" parent="." unique_id=1599337450]
+offset_left = 398.0
+offset_top = 443.0
+offset_right = 540.0
+offset_bottom = 514.0
 action_mode = 0
-text = "Nature"
+texture_normal = SubResource("CompressedTexture2D_irxef")
+ignore_texture_size = true
+stretch_mode = 0
 script = ExtResource("2_nltto")
 
-[node name="Button2" type="Button" parent="." unique_id=1402371155]
-offset_left = 631.0
-offset_top = 457.0
-offset_right = 730.0
-offset_bottom = 488.0
-text = "Cyberpunk"
+[node name="Button2" type="TextureButton" parent="." unique_id=2016660055]
+offset_left = 635.0
+offset_top = 443.0
+offset_right = 771.7059
+offset_bottom = 513.0
+texture_normal = ExtResource("6_waa4j")
+ignore_texture_size = true
+stretch_mode = 0
 script = ExtResource("3_nltto")
 
 [node name="Label" type="Label" parent="." unique_id=1232209513]
@@ -55,9 +65,12 @@ text = "Use arrow keys to navigate
 Pick Your Theme"
 horizontal_alignment = 1
 
-[node name="Label2" type="Label" parent="." unique_id=1900436383]
-offset_left = 500.0
-offset_top = 503.0
-offset_right = 663.0
-offset_bottom = 533.0
-text = "Press ENTER to begin"
+[node name="StartBtn" type="TextureButton" parent="." unique_id=1600699689]
+offset_left = 520.0
+offset_top = 535.0
+offset_right = 663.2558
+offset_bottom = 612.0
+texture_normal = ExtResource("8_ok7cu")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("9_ok7cu")
