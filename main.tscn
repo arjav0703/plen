@@ -4,10 +4,11 @@
 [ext_resource type="Script" uid="uid://jdnem111ambv" path="res://main.gd" id="1_ycdy4"]
 [ext_resource type="Texture2D" uid="uid://noecytvl0osc" path="res://lilguy1.png" id="2_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cwd56tvgfbuas" path="res://ui.tscn" id="2_efxa6"]
-[ext_resource type="Texture2D" uid="uid://btk06dwfqenp7" path="res://gameover.png" id="2_w48qg"]
+[ext_resource type="PackedScene" uid="uid://rbqtevy36pa0" path="res://game_over_ui.tscn" id="3_efxa6"]
 [ext_resource type="Texture2D" uid="uid://dibrmxt3klt2y" path="res://lilguy2.png" id="3_lquwl"]
 [ext_resource type="Texture2D" uid="uid://dqnajj468sd0h" path="res://lilguy3.png" id="4_7mycd"]
 [ext_resource type="PackedScene" uid="uid://cfuk2mywfw2ja" path="res://background.tscn" id="5_efxa6"]
+[ext_resource type="Script" uid="uid://rkpbnsr3a85s" path="res://lilguy_sprite.gd" id="8_dg77c"]
 [ext_resource type="PackedScene" uid="uid://bhqjfy2f335fd" path="res://plen.tscn" id="10_efxa6"]
 [ext_resource type="Script" uid="uid://2xb8jnagawx0" path="res://ground.gd" id="12_dg77c"]
 [ext_resource type="AudioStream" uid="uid://bpkbrtc8xy3ei" path="res://mondamusic-retro-arcade-game-music-512837.mp3" id="16_2cqfq"]
@@ -44,42 +45,8 @@ visible = false
 position = Vector2(892, 586.5)
 shape = SubResource("RectangleShape2D_2bj2m")
 
-[node name="GameOverUI" type="CanvasLayer" parent="." unique_id=727611623]
-process_mode = 3
+[node name="GameOverUI" parent="." unique_id=1480075617 instance=ExtResource("3_efxa6")]
 visible = false
-
-[node name="DimBackground" type="ColorRect" parent="GameOverUI" unique_id=668381249]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.45706457, 0.16670465, 0.2448855, 0.57254905)
-
-[node name="CenterContainer" type="CenterContainer" parent="GameOverUI/DimBackground" unique_id=167575664]
-layout_mode = 0
-offset_right = 1154.0
-offset_bottom = 651.0
-
-[node name="PanelContainer" type="PanelContainer" parent="GameOverUI/DimBackground/CenterContainer" unique_id=1905623529]
-layout_mode = 2
-
-[node name="VBoxContainer" type="VBoxContainer" parent="GameOverUI/DimBackground/CenterContainer/PanelContainer" unique_id=1107436864]
-layout_mode = 2
-
-[node name="Sprite2D" type="Sprite2D" parent="GameOverUI/DimBackground/CenterContainer/PanelContainer/VBoxContainer" unique_id=655979151]
-position = Vector2(59.00009, -116.500015)
-scale = Vector2(0.9239999, 0.894)
-texture = ExtResource("2_w48qg")
-
-[node name="RestartButton" type="Button" parent="GameOverUI/DimBackground/CenterContainer/PanelContainer/VBoxContainer/Sprite2D" unique_id=79903507]
-offset_left = -63.852966
-offset_top = 130.31322
-offset_right = 11.147034
-offset_bottom = 161.31322
-text = "RESTART"
-flat = true
-icon_alignment = 1
 
 [node name="Background" parent="." unique_id=1148106030 instance=ExtResource("5_efxa6")]
 
@@ -90,6 +57,7 @@ position = Vector2(164, 392)
 scale = Vector2(0.11027774, 0.11027774)
 sprite_frames = SubResource("SpriteFrames_pq04u")
 animation = &"intro"
+script = ExtResource("8_dg77c")
 
 [node name="Plen Body 2D" parent="." unique_id=1033843831 instance=ExtResource("10_efxa6")]
 position = Vector2(1, 0)

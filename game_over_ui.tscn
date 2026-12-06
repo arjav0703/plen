@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://btk06dwfqenp7" path="res://gameover.png" id="1_ji7mg"]
 [ext_resource type="Texture2D" uid="uid://ljtxe52jb34t" path="res://restartbtn.png" id="2_xu1am"]
+[ext_resource type="Script" uid="uid://b2tu64md51prd" path="res://restart_button.gd" id="3_nwi6w"]
 
 [node name="GameOverUI" type="CanvasLayer" unique_id=1480075617]
 process_mode = 3
@@ -38,3 +39,4 @@ offset_bottom = 239.37361
 texture_normal = ExtResource("2_xu1am")
 ignore_texture_size = true
 stretch_mode = 0
+script = ExtResource("3_nwi6w")

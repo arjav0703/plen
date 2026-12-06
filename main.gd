@@ -4,7 +4,7 @@ const OBSTACLE_SCENE: PackedScene = preload("res://obstacle.tscn")
 
 @onready var player: Node2D = $"Plen Body 2D"
 @onready var game_over_ui: CanvasLayer = $GameOverUI
-@onready var restart_button: Button = $GameOverUI/DimBackground/CenterContainer/PanelContainer/VBoxContainer/Sprite2D/RestartButton
+@onready var restart_button: TextureButton = $GameOverUI/DimBackground/CenterContainer/PanelContainer/VBoxContainer/Sprite2D/RestartButton
 @onready var lil_guy_animation = $"Lil Guy/AnimatedSprite2D"
 @onready var lil_guy = $"Lil Guy"
 @export var spawn_distance: float = 500.0
@@ -31,7 +31,7 @@ func _ready() -> void:
 
 	start_btn.start_requested.connect(_start_game)
 
-	restart_button.pressed.connect(_restart_game)
+	restart_button.restart_requested.connect(_restart_game)
 
 	spawn_timer = Timer.new()
 	spawn_timer.one_shot = true
