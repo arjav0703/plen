@@ -21,6 +21,9 @@ https://github.com/user-attachments/assets/6e4c3537-3704-4168-9c37-0a3ebbeaf338
 
 All the art is drawn by me in aseprite.
 
+## Note for reviewers:
+I spent ~23 hours on this project but i was only able to track ~6.6 because of issues with godot wakatime and my lack of awareness. The progress for those hours is evident in the git commits :) 
+
 ### AI usage declaration
 used ai occasionaly as i got stuck. some parts (~10-15%) of code are ai generated. no tutorials used.
 
