@@ -1,6 +1,6 @@
 extends Node2D
 
-const OBSTACLE_SCENE: PackedScene = preload("res://obstacle.tscn")
+const OBSTACLE_SCENE: PackedScene = preload("res://scenes/obstacle.tscn")
 
 @onready var player: Node2D = $"Plen Body 2D"
 @onready var game_over_ui: CanvasLayer = $GameOverUI

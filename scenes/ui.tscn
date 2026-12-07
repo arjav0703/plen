@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://cwd56tvgfbuas"]
 
-[ext_resource type="Script" uid="uid://b41qe4wkowlm1" path="res://welcome_ui.gd" id="1_m6e0p"]
+[ext_resource type="Script" uid="uid://b41qe4wkowlm1" path="res://scripts/welcome_ui.gd" id="1_m6e0p"]
 [ext_resource type="Texture2D" uid="uid://cf6ahcamtkbak" path="res://assets/text_plen.png" id="2_27fn8"]
-[ext_resource type="Script" uid="uid://6i7kqtsk4vk1" path="res://button.gd" id="2_nltto"]
-[ext_resource type="Script" uid="uid://bft7hj8njl0pr" path="res://button_2.gd" id="3_nltto"]
+[ext_resource type="Script" uid="uid://6i7kqtsk4vk1" path="res://scripts/button.gd" id="2_nltto"]
+[ext_resource type="Script" uid="uid://bft7hj8njl0pr" path="res://scripts/button_2.gd" id="3_nltto"]
 [ext_resource type="Texture2D" uid="uid://d2s5del65u0io" path="res://assets/cyberpunk.png" id="5_n5ude"]
 [ext_resource type="Texture2D" uid="uid://dqgnaxjc5uxga" path="res://assets/cyberbtn.png" id="6_waa4j"]
-[ext_resource type="Script" uid="uid://cqeg5xgn2gbkd" path="res://cyberpunk_bg.gd" id="6_y4yjw"]
+[ext_resource type="Script" uid="uid://cqeg5xgn2gbkd" path="res://scripts/cyberpunk_bg.gd" id="6_y4yjw"]
 [ext_resource type="Texture2D" uid="uid://0k6crs3cse3i" path="res://assets/startbtn.png" id="8_ok7cu"]
-[ext_resource type="Script" uid="uid://cykay88yaj5mt" path="res://startbtn.gd" id="9_ok7cu"]
+[ext_resource type="Script" uid="uid://cykay88yaj5mt" path="res://scripts/startbtn.gd" id="9_ok7cu"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_irxef"]
 load_path = "res://.godot/imported/skybtn.png-d9a4122552ae997edc4e4a3474bd8f44.ctex"

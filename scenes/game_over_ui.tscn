@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://rbqtevy36pa0"]
 
-[ext_resource type="Texture2D" uid="uid://btk06dwfqenp7" path="res://assets/gameover.png" id="1_ji7mg"]
-[ext_resource type="Texture2D" uid="uid://ljtxe52jb34t" path="res://assets/restartbtn.png" id="2_xu1am"]
-[ext_resource type="Script" uid="uid://b2tu64md51prd" path="res://restart_button.gd" id="3_nwi6w"]
+[ext_resource type="Texture2D" uid="uid://btk06dwfqenp7" path="res://assets/gameover.png" id="1_lk38d"]
+[ext_resource type="Texture2D" uid="uid://ljtxe52jb34t" path="res://assets/restartbtn.png" id="2_nbgkd"]
+[ext_resource type="Script" uid="uid://b2tu64md51prd" path="res://scripts/restart_button.gd" id="3_cotc0"]
 
 [node name="GameOverUI" type="CanvasLayer" unique_id=1480075617]
 process_mode = 3
@@ -29,14 +29,14 @@ layout_mode = 2
 [node name="Sprite2D" type="Sprite2D" parent="DimBackground/CenterContainer/PanelContainer/VBoxContainer" unique_id=1989427557]
 position = Vector2(7.999962, -103)
 scale = Vector2(0.9239999, 0.894)
-texture = ExtResource("1_ji7mg")
+texture = ExtResource("1_lk38d")
 
 [node name="RestartButton" type="TextureButton" parent="DimBackground/CenterContainer/PanelContainer/VBoxContainer/Sprite2D" unique_id=1721917223]
 offset_left = -114.718575
 offset_top = 129.75392
 offset_right = 131.54684
 offset_bottom = 239.37361
-texture_normal = ExtResource("2_xu1am")
+texture_normal = ExtResource("2_nbgkd")
 ignore_texture_size = true
 stretch_mode = 0
-script = ExtResource("3_nwi6w")
+script = ExtResource("3_cotc0")
