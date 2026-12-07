@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bn61q8166piod"
-path="res://.godot/imported/plen4.png-eabd9b241aae9bb1c2031ca18ef5cfef.ctex"
+uid="uid://cxgps1x5f7ej1"
+path="res://.godot/imported/plen3.png-dd596ede5058161a3b5e461252330d96.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://plen4.png"
-dest_files=["res://.godot/imported/plen4.png-eabd9b241aae9bb1c2031ca18ef5cfef.ctex"]
+source_file="res://assets/plen3.png"
+dest_files=["res://.godot/imported/plen3.png-dd596ede5058161a3b5e461252330d96.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3d16eop7xamv"
-path="res://.godot/imported/birb2.png-0f21db272c82bdcbc7ba974b6bde41eb.ctex"
+uid="uid://noecytvl0osc"
+path="res://.godot/imported/lilguy1.png-e33b21e268ea72dd299e53ccc05ba8f6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://birb2.png"
-dest_files=["res://.godot/imported/birb2.png-0f21db272c82bdcbc7ba974b6bde41eb.ctex"]
+source_file="res://assets/lilguy1.png"
+dest_files=["res://.godot/imported/lilguy1.png-e33b21e268ea72dd299e53ccc05ba8f6.ctex"]
 
 [params]
 

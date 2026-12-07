@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dp200x3aojybg"
-path="res://.godot/imported/birb1.png-376a6d2bde5301d1f8178df3ab2ea9be.ctex"
+uid="uid://dgjk4nyb4yiqv"
+path="res://.godot/imported/cyberplen1.png-3d934ae2e328ad592176df3facd5a15a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://birb1.png"
-dest_files=["res://.godot/imported/birb1.png-376a6d2bde5301d1f8178df3ab2ea9be.ctex"]
+source_file="res://assets/cyberplen1.png"
+dest_files=["res://.godot/imported/cyberplen1.png-3d934ae2e328ad592176df3facd5a15a.ctex"]
 
 [params]
 

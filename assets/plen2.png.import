@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ljtxe52jb34t"
-path="res://.godot/imported/restartbtn.png-a28a31816d237659ce2ed8966e585d2a.ctex"
+uid="uid://c2bwf2gey0xh4"
+path="res://.godot/imported/plen2.png-e7a8d77a9d7a25d92a153a86add1de05.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://restartbtn.png"
-dest_files=["res://.godot/imported/restartbtn.png-a28a31816d237659ce2ed8966e585d2a.ctex"]
+source_file="res://assets/plen2.png"
+dest_files=["res://.godot/imported/plen2.png-e7a8d77a9d7a25d92a153a86add1de05.ctex"]
 
 [params]
 

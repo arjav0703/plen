@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxpoasdqf1p3p"
-path="res://.godot/imported/skybtn.png-d9a4122552ae997edc4e4a3474bd8f44.ctex"
+uid="uid://bml1ovl8krntu"
+path="res://.godot/imported/cyberplen3.png-ff92335b39d321c0fe04a1960f97e2df.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://skybtn.png"
-dest_files=["res://.godot/imported/skybtn.png-d9a4122552ae997edc4e4a3474bd8f44.ctex"]
+source_file="res://assets/cyberplen3.png"
+dest_files=["res://.godot/imported/cyberplen3.png-ff92335b39d321c0fe04a1960f97e2df.ctex"]
 
 [params]
 

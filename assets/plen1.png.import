@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2s5del65u0io"
-path="res://.godot/imported/cyberpunk.png-7e8ea15eb4ae80f512c22d630d8d14ba.ctex"
+uid="uid://0s57n6yr4hu8"
+path="res://.godot/imported/plen1.png-60e965f459cb7324503069361b3734bf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://cyberpunk.png"
-dest_files=["res://.godot/imported/cyberpunk.png-7e8ea15eb4ae80f512c22d630d8d14ba.ctex"]
+source_file="res://assets/plen1.png"
+dest_files=["res://.godot/imported/plen1.png-60e965f459cb7324503069361b3734bf.ctex"]
 
 [params]
 

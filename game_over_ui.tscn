@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://rbqtevy36pa0"]
 
-[ext_resource type="Texture2D" uid="uid://btk06dwfqenp7" path="res://gameover.png" id="1_ji7mg"]
-[ext_resource type="Texture2D" uid="uid://ljtxe52jb34t" path="res://restartbtn.png" id="2_xu1am"]
+[ext_resource type="Texture2D" uid="uid://btk06dwfqenp7" path="res://assets/gameover.png" id="1_ji7mg"]
+[ext_resource type="Texture2D" uid="uid://ljtxe52jb34t" path="res://assets/restartbtn.png" id="2_xu1am"]
 [ext_resource type="Script" uid="uid://b2tu64md51prd" path="res://restart_button.gd" id="3_nwi6w"]
 
 [node name="GameOverUI" type="CanvasLayer" unique_id=1480075617]

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bml1ovl8krntu"
-path="res://.godot/imported/cyberplen3.png-6e9669ed1c678c8b39b583aeae1e8d76.ctex"
+uid="uid://bo8k4mkj7njwq"
+path="res://.godot/imported/index.icon.png-5665fad188e88d1e882500a4376bfe02.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://cyberplen3.png"
-dest_files=["res://.godot/imported/cyberplen3.png-6e9669ed1c678c8b39b583aeae1e8d76.ctex"]
+source_file="res://index.icon.png"
+dest_files=["res://.godot/imported/index.icon.png-5665fad188e88d1e882500a4376bfe02.ctex"]
 
 [params]
 

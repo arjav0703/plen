@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0s57n6yr4hu8"
-path="res://.godot/imported/plen1.png-1fcfdab14be5ed9c2e733886cd6f2081.ctex"
+uid="uid://b4wqnkl2d2grf"
+path="res://.godot/imported/cyberpunkparallax.png-5e4f86839f499115e12e836d15e1e699.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://plen1.png"
-dest_files=["res://.godot/imported/plen1.png-1fcfdab14be5ed9c2e733886cd6f2081.ctex"]
+source_file="res://assets/cyberpunkparallax.png"
+dest_files=["res://.godot/imported/cyberpunkparallax.png-5e4f86839f499115e12e836d15e1e699.ctex"]
 
 [params]
 

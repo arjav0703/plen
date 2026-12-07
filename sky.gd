@@ -1,7 +1,7 @@
 extends Sprite2D
 
-var sky_texture = preload("res://sky.png")
-var cyberpunk_texture = preload("res://cyberpunkparallax.png")
+var sky_texture = preload("res://assets/sky.png")
+var cyberpunk_texture = preload("res://assets/cyberpunkparallax.png")
 
 
 

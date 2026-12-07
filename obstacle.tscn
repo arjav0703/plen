@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://codesriff5arn"]
 
 [ext_resource type="Script" uid="uid://m43c6hvyf2cq" path="res://bird.gd" id="1_cchwj"]
-[ext_resource type="Texture2D" uid="uid://dp200x3aojybg" path="res://birb1.png" id="1_j88tq"]
-[ext_resource type="Texture2D" uid="uid://b3d16eop7xamv" path="res://birb2.png" id="2_cchwj"]
-[ext_resource type="Texture2D" uid="uid://dgjk4nyb4yiqv" path="res://cyberplen1.png" id="4_c2epm"]
-[ext_resource type="Texture2D" uid="uid://bb5chuk5qppa1" path="res://cyberplen2.png" id="5_snuee"]
-[ext_resource type="Texture2D" uid="uid://bml1ovl8krntu" path="res://cyberplen3.png" id="6_6pt3h"]
+[ext_resource type="Texture2D" uid="uid://dp200x3aojybg" path="res://assets/birb1.png" id="1_j88tq"]
+[ext_resource type="Texture2D" uid="uid://b3d16eop7xamv" path="res://assets/birb2.png" id="2_cchwj"]
+[ext_resource type="Texture2D" uid="uid://dgjk4nyb4yiqv" path="res://assets/cyberplen1.png" id="4_c2epm"]
+[ext_resource type="Texture2D" uid="uid://bb5chuk5qppa1" path="res://assets/cyberplen2.png" id="5_snuee"]
+[ext_resource type="Texture2D" uid="uid://bml1ovl8krntu" path="res://assets/cyberplen3.png" id="6_6pt3h"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_axl6x"]
 animations = [{
