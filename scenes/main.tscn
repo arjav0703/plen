@@ -47,7 +47,7 @@ visible = false
 [node name="Lil Guy" type="CharacterBody2D" parent="." unique_id=1798979674]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Lil Guy" unique_id=1898739680]
-position = Vector2(164, 392)
+position = Vector2(164, 389)
 scale = Vector2(0.11027774, 0.11027774)
 sprite_frames = SubResource("SpriteFrames_pq04u")
 animation = &"intro"
@@ -72,7 +72,7 @@ scale = Vector2(0.36109376, 0.35979164)
 texture = ExtResource("1_ig7tw")
 script = ExtResource("12_dg77c")
 
-[node name="Ground collision" type="StaticBody2D" parent="Ground" unique_id=1084380182]
+[node name="Ground collision" type="StaticBody2D" parent="Ground" unique_id=740519645]
 position = Vector2(1012, -254)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Ground/Ground collision" unique_id=1202651736]

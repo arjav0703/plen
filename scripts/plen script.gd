@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-@onready var _animated_sprite = $AnimatedSprite2D
+@onready var fly_sprite = $"Fly Sprite"
 
 
 const SPEED = 300
@@ -12,17 +12,19 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	var plen_rotation = 3.14/8
 	if Input.is_action_pressed("ui_up"):
-		_animated_sprite.rotation = -plen_rotation	
+		fly_sprite.rotation = -plen_rotation	
 	elif Input.is_action_pressed("ui_down"):
-		_animated_sprite.rotation = plen_rotation
+		fly_sprite.rotation = plen_rotation
 	else:
-		_animated_sprite.rotation_degrees = 0
+		fly_sprite.rotation_degrees = 0
 
 	if Input.is_action_pressed("ui_right"):
-		_animated_sprite.play("default")
+		fly_sprite.play("default")
 	else:
-		_animated_sprite.stop()
+		fly_sprite.stop()
 	
+	if get_slide_collision_count() > 0:
+		fly_sprite.play("crash")
 		
 		
 	var lift := Input.get_axis("ui_up", "ui_down")
@@ -45,5 +47,6 @@ func _physics_process(delta: float) -> void:
 		
 		if velocity.x < 1:
 			velocity.x = 0
-
+	
+	
 	move_and_slide()
