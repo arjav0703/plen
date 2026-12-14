@@ -7,6 +7,23 @@
 [ext_resource type="Texture2D" uid="uid://bb5chuk5qppa1" path="res://assets/cyberplen2.png" id="5_snuee"]
 [ext_resource type="Texture2D" uid="uid://bml1ovl8krntu" path="res://assets/cyberplen3.png" id="6_6pt3h"]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_pq04u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_c2epm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_snuee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6pt3h")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.5
+}]
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_axl6x"]
 animations = [{
 "frames": [{
@@ -27,40 +44,19 @@ animations = [{
 "speed": 2.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_yr30m"]
-size = Vector2(78, 81)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_pq04u"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("4_c2epm")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_snuee")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_6pt3h")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 1.5
-}]
-
 [node name="birb" type="Area2D" unique_id=1756775322]
 script = ExtResource("1_cchwj")
 
+[node name="Cyberplen" type="AnimatedSprite2D" parent="." unique_id=827932867]
+position = Vector2(1052, 274)
+scale = Vector2(0.1927084, 0.19270842)
+sprite_frames = SubResource("SpriteFrames_pq04u")
+frame_progress = 0.62278533
+
 [node name="Bird Sprite" type="AnimatedSprite2D" parent="." unique_id=58139342]
-position = Vector2(1043, 267)
+position = Vector2(1035, 274)
 scale = Vector2(0.2733333, 0.27333334)
 sprite_frames = SubResource("SpriteFrames_axl6x")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=404270009]
-position = Vector2(1045, 265)
-shape = SubResource("RectangleShape2D_yr30m")
-
-[node name="Cyberplen" type="AnimatedSprite2D" parent="." unique_id=827932867]
-position = Vector2(1043, 267)
-scale = Vector2(0.2733333, 0.27333334)
-sprite_frames = SubResource("SpriteFrames_pq04u")
-frame_progress = 0.62278533
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=2050275180]
+polygon = PackedVector2Array(996, 270, 1019, 266, 1030, 247, 1040, 233, 1063, 230, 1070, 243, 1082, 255, 1095, 262, 1113, 266, 1087, 305, 1057, 315, 1039, 317, 1026, 313, 1019, 308, 1016, 294, 1001, 286, 994, 278)

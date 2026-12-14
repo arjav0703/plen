@@ -13,9 +13,6 @@
 [ext_resource type="Script" uid="uid://2xb8jnagawx0" path="res://scripts/ground.gd" id="12_dg77c"]
 [ext_resource type="AudioStream" uid="uid://bpkbrtc8xy3ei" path="res://assets/sound/mondamusic-retro-arcade-game-music-512837.mp3" id="16_2cqfq"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_2bj2m"]
-size = Vector2(1818, 169)
-
 [sub_resource type="SpriteFrames" id="SpriteFrames_pq04u"]
 animations = [{
 "frames": [{
@@ -33,17 +30,14 @@ animations = [{
 "speed": 3.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2bj2m"]
+size = Vector2(2300, 169)
+
 [node name="Node" type="Node2D" unique_id=1109718483]
 script = ExtResource("1_ycdy4")
 
 [node name="WelcomeUI" parent="." unique_id=1615274765 instance=ExtResource("2_efxa6")]
 visible = false
-
-[node name="Ground collision" type="StaticBody2D" parent="." unique_id=1084380182]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground collision" unique_id=1202651736]
-position = Vector2(892, 586.5)
-shape = SubResource("RectangleShape2D_2bj2m")
 
 [node name="GameOverUI" parent="." unique_id=1480075617 instance=ExtResource("3_efxa6")]
 visible = false
@@ -77,3 +71,10 @@ position = Vector2(1588.0001, 79.999985)
 scale = Vector2(0.36109376, 0.35979164)
 texture = ExtResource("1_ig7tw")
 script = ExtResource("12_dg77c")
+
+[node name="Ground collision" type="StaticBody2D" parent="Ground" unique_id=1084380182]
+position = Vector2(1012, -254)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground/Ground collision" unique_id=1202651736]
+position = Vector2(0, 597)
+shape = SubResource("RectangleShape2D_2bj2m")
