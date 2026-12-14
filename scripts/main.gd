@@ -33,6 +33,9 @@ func _ready() -> void:
 
 	restart_button.restart_requested.connect(_restart_game)
 
+	if player.has_signal("crashed"):
+		player.crashed.connect(_end_game)
+
 	spawn_timer = Timer.new()
 	spawn_timer.one_shot = true
 	add_child(spawn_timer)
@@ -112,8 +115,13 @@ func _process(_delta: float) -> void:
 
 
 func _end_game() -> void:
+	if game_over:
+		return
 	game_over = true
 	spawn_timer.stop()
+	if player.has_method("crash"):
+		player.crash()
+		await get_tree().create_timer(0.7).timeout
 	game_over_ui.show()
 	get_tree().paused = true
 
