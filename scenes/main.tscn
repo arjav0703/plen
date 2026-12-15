@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://cjqo7gi1rd4mb"]
 
-[ext_resource type="Texture2D" uid="uid://btg2y3u5ke2ae" path="res://assets/ground.png" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://jdnem111ambv" path="res://scripts/main.gd" id="1_ycdy4"]
 [ext_resource type="Texture2D" uid="uid://noecytvl0osc" path="res://assets/lilguy1.png" id="2_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cwd56tvgfbuas" path="res://scenes/ui.tscn" id="2_efxa6"]
@@ -69,7 +68,6 @@ repeat_times = 2
 [node name="Ground" type="Sprite2D" parent="Ground" unique_id=1050794984]
 position = Vector2(1588.0001, 79.999985)
 scale = Vector2(0.36109376, 0.35979164)
-texture = ExtResource("1_ig7tw")
 script = ExtResource("12_dg77c")
 
 [node name="Ground collision" type="StaticBody2D" parent="Ground" unique_id=740519645]
