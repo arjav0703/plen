@@ -3,6 +3,7 @@ extends CharacterBody2D
 signal crashed
 
 @onready var fly_sprite = $"Fly Sprite"
+@onready var collision_polygon: CollisionPolygon2D = $CollisionPolygon2D
 
 const SPEED = 300
 const CRASH_FALL_SPEED = 420.0
@@ -14,14 +15,17 @@ func _ready() -> void:
 	fly_sprite.sprite_frames.set_animation_loop("crash", false)
 	fly_sprite.animation_finished.connect(_on_animation_finished)
 
+func _set_tilt(angle: float) -> void:
+	fly_sprite.rotation = angle
+	collision_polygon.rotation = angle
+
 func crash() -> void:
 	if is_crashed:
 		return
 	is_crashed = true
 	velocity = Vector2(max(velocity.x * 0.25, 60), CRASH_FALL_SPEED * 0.3)
-	fly_sprite.rotation_degrees = 12
-	set_deferred("collision_layer", 0)
-	set_deferred("collision_mask", 0)
+	_set_tilt(deg_to_rad(12))
+	collision_polygon.set_deferred("disabled", true)
 	fly_sprite.play("crash")
 	crashed.emit()
 
@@ -34,17 +38,17 @@ func _physics_process(delta: float) -> void:
 	if is_crashed:
 		velocity.y = min(velocity.y + CRASH_FALL_ACCEL * delta, CRASH_FALL_SPEED)
 		velocity.x = move_toward(velocity.x, 0, 120 * delta)
-		fly_sprite.rotation_degrees = move_toward(fly_sprite.rotation_degrees, 35, 90 * delta)
+		_set_tilt(move_toward(fly_sprite.rotation, deg_to_rad(35), deg_to_rad(90) * delta))
 		move_and_slide()
 		return
 
-	var plen_rotation = 3.14 / 8
+	var plen_rotation = PI / 8
 	if Input.is_action_pressed("ui_up"):
-		fly_sprite.rotation = -plen_rotation
+		_set_tilt(-plen_rotation)
 	elif Input.is_action_pressed("ui_down"):
-		fly_sprite.rotation = plen_rotation
+		_set_tilt(plen_rotation)
 	else:
-		fly_sprite.rotation_degrees = 0
+		_set_tilt(0.0)
 
 	if Input.is_action_pressed("ui_right"):
 		fly_sprite.play("default")

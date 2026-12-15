@@ -211,4 +211,5 @@ stream = ExtResource("7_i5aha")
 autoplay = true
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1013369318]
-polygon = PackedVector2Array(112, 256, 122, 238, 188, 254, 241, 273, 221, 284, 176, 291, 150, 297, 136, 290, 132, 286, 117, 286, 110, 287, 108, 266)
+position = Vector2(177, 272.00003)
+polygon = PackedVector2Array(-65, -16, -55, -34, 11, -18, 64, 1, 44, 12, -1, 19, -27, 25, -41, 18, -45, 14, -60, 14, -67, 15, -69, -6)
