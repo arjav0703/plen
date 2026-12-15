@@ -168,7 +168,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"crash",
-"speed": 66.0
+"speed": 96.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -204,7 +204,7 @@ position = Vector2(177, 272.00003)
 scale = Vector2(0.08847222, 0.071248844)
 sprite_frames = SubResource("SpriteFrames_2bj2m")
 animation = &"crash"
-frame_progress = 0.5044256
+frame_progress = 0.31020796
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1153173618]
 stream = ExtResource("7_i5aha")

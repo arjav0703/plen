@@ -119,9 +119,10 @@ func _end_game() -> void:
 		return
 	game_over = true
 	spawn_timer.stop()
+
 	if player.has_method("crash"):
 		player.crash()
-		await get_tree().create_timer(0.7).timeout
+		await get_tree().create_timer(1.2).timeout
 	game_over_ui.show()
 	get_tree().paused = true
 

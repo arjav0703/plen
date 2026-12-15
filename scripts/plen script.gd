@@ -5,6 +5,8 @@ signal crashed
 @onready var fly_sprite = $"Fly Sprite"
 
 const SPEED = 300
+const CRASH_FALL_SPEED = 420.0
+const CRASH_FALL_ACCEL = 900.0
 var is_crashed := false
 
 func _ready() -> void:
@@ -16,8 +18,10 @@ func crash() -> void:
 	if is_crashed:
 		return
 	is_crashed = true
-	velocity = Vector2.ZERO
-	fly_sprite.rotation_degrees = 0
+	velocity = Vector2(max(velocity.x * 0.25, 60), CRASH_FALL_SPEED * 0.3)
+	fly_sprite.rotation_degrees = 12
+	set_deferred("collision_layer", 0)
+	set_deferred("collision_mask", 0)
 	fly_sprite.play("crash")
 	crashed.emit()
 
@@ -26,8 +30,12 @@ func _on_animation_finished() -> void:
 		fly_sprite.frame = fly_sprite.sprite_frames.get_frame_count("crash") - 1
 		fly_sprite.pause()
 
-func _physics_process(_delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	if is_crashed:
+		velocity.y = min(velocity.y + CRASH_FALL_ACCEL * delta, CRASH_FALL_SPEED)
+		velocity.x = move_toward(velocity.x, 0, 120 * delta)
+		fly_sprite.rotation_degrees = move_toward(fly_sprite.rotation_degrees, 35, 90 * delta)
+		move_and_slide()
 		return
 
 	var plen_rotation = 3.14 / 8
