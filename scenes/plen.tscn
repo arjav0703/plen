@@ -45,6 +45,8 @@
 [ext_resource type="Texture2D" uid="uid://bei4kg0qvve70" path="res://assets/crash animation/plen crash36.png" id="38_knak6"]
 [ext_resource type="Texture2D" uid="uid://cmdoyp6n30o5u" path="res://assets/crash animation/plen crash37.png" id="39_rfsy4"]
 [ext_resource type="Texture2D" uid="uid://una1ov0ilvef" path="res://assets/crash animation/plen crash38.png" id="40_bewrk"]
+[ext_resource type="AudioStream" uid="uid://cxqqom7v82c3s" path="res://assets/sound/dallonprofe-paper-crinkle-291786.mp3" id="46_ykl3r"]
+[ext_resource type="AudioStream" uid="uid://c0fjicmktrd63" path="res://assets/sound/vadim_makes_sound-retro-arcade-game-over-622954.mp3" id="47_jaifw"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_2bj2m"]
 animations = [{
@@ -206,10 +208,17 @@ sprite_frames = SubResource("SpriteFrames_2bj2m")
 animation = &"crash"
 frame_progress = 0.31020796
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1153173618]
+[node name="Wind Sound" type="AudioStreamPlayer2D" parent="." unique_id=1153173618]
 stream = ExtResource("7_i5aha")
 autoplay = true
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1013369318]
 position = Vector2(177, 272.00003)
 polygon = PackedVector2Array(-65, -16, -55, -34, 11, -18, 64, 1, 44, 12, -1, 19, -27, 25, -41, 18, -45, 14, -60, 14, -67, 15, -69, -6)
+
+[node name="Crash Sound" type="AudioStreamPlayer2D" parent="." unique_id=377031082]
+stream = ExtResource("46_ykl3r")
+
+[node name="Over Sound" type="AudioStreamPlayer2D" parent="." unique_id=1172810527]
+stream = ExtResource("47_jaifw")
+volume_db = 6.804

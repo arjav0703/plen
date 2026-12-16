@@ -55,8 +55,9 @@ script = ExtResource("8_dg77c")
 [node name="Plen Body 2D" parent="." unique_id=1033843831 instance=ExtResource("10_efxa6")]
 position = Vector2(1, 0)
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2122514596]
+[node name="bg music" type="AudioStreamPlayer" parent="." unique_id=2122514596]
 stream = ExtResource("16_2cqfq")
+volume_db = -4.562
 autoplay = true
 
 [node name="Ground" type="Parallax2D" parent="." unique_id=635237511]

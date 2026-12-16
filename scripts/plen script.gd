@@ -19,13 +19,21 @@ func _set_tilt(angle: float) -> void:
 	fly_sprite.rotation = angle
 	collision_polygon.rotation = angle
 
+@onready var crash_sound = $"Crash Sound"
+@onready var over_sound = $"Over Sound"
+@onready var bg_music = $"../bg music"
 func crash() -> void:
 	if is_crashed:
 		return
 	is_crashed = true
 	velocity = Vector2(max(velocity.x * 0.25, 60), CRASH_FALL_SPEED * 0.3)
 	_set_tilt(deg_to_rad(12))
+	
 	fly_sprite.play("crash")
+	bg_music.stop()
+	crash_sound.play()
+	over_sound.play()
+	await get_tree().create_timer(1).timeout
 	crashed.emit()
 
 func _on_animation_finished() -> void:
