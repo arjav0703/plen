@@ -25,7 +25,6 @@ func crash() -> void:
 	is_crashed = true
 	velocity = Vector2(max(velocity.x * 0.25, 60), CRASH_FALL_SPEED * 0.3)
 	_set_tilt(deg_to_rad(12))
-	collision_polygon.set_deferred("disabled", true)
 	fly_sprite.play("crash")
 	crashed.emit()
 
