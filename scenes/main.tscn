@@ -10,6 +10,8 @@
 [ext_resource type="Script" uid="uid://rkpbnsr3a85s" path="res://scripts/lilguy_sprite.gd" id="8_dg77c"]
 [ext_resource type="PackedScene" uid="uid://bhqjfy2f335fd" path="res://scenes/plen.tscn" id="10_efxa6"]
 [ext_resource type="Script" uid="uid://2xb8jnagawx0" path="res://scripts/ground.gd" id="12_dg77c"]
+[ext_resource type="Script" uid="uid://bcw3x253p0yue" path="res://scripts/score.gd" id="12_eb6dy"]
+[ext_resource type="FontFile" uid="uid://d17lxg7x0mhcb" path="res://assets/PressStart2P-Regular.ttf" id="12_trceg"]
 [ext_resource type="AudioStream" uid="uid://bpkbrtc8xy3ei" path="res://assets/sound/mondamusic-retro-arcade-game-music-512837.mp3" id="16_2cqfq"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_pq04u"]
@@ -75,5 +77,17 @@ script = ExtResource("12_dg77c")
 position = Vector2(1012, -254)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Ground/Ground collision" unique_id=1202651736]
-position = Vector2(0, 597)
+position = Vector2(-1, 589)
 shape = SubResource("RectangleShape2D_2bj2m")
+
+[node name="Score Canvas" type="CanvasLayer" parent="." unique_id=818863301]
+
+[node name="Score label" type="RichTextLabel" parent="Score Canvas" unique_id=868316996]
+offset_left = 877.0
+offset_top = 17.0
+offset_right = 1122.0
+offset_bottom = 80.0
+theme_override_fonts/normal_font = ExtResource("12_trceg")
+theme_override_font_sizes/normal_font_size = 27
+custom_effects = [null]
+script = ExtResource("12_eb6dy")
