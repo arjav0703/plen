@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c1danyfhadvn2"]
+
+[ext_resource type="Script" uid="uid://bx6rhp4t8kvvy" path="res://scripts/shield.gd" id="1_vtru8"]
+[ext_resource type="Texture2D" uid="uid://cu1nptkm7sywb" path="res://assets/guard.png" id="2_ohv3a"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pq04u"]
+radius = 44.0
+
+[node name="Node2D" type="Area2D" unique_id=1155359832]
+script = ExtResource("1_vtru8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=988544991]
+shape = SubResource("CircleShape2D_pq04u")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1107479545]
+scale = Vector2(0.14626864, 0.14626864)
+texture = ExtResource("2_ohv3a")

@@ -3,6 +3,7 @@ extends Node2D
 const OBSTACLE_SCENE: PackedScene = preload("res://scenes/obstacle.tscn")
 
 @onready var player: Node2D = $"Plen Body 2D"
+@onready var player_collision: CollisionPolygon2D = $"Plen Body 2D/CollisionPolygon2D"
 @onready var game_over_ui: CanvasLayer = $GameOverUI
 @onready var restart_button: TextureButton = $GameOverUI/DimBackground/CenterContainer/PanelContainer/VBoxContainer/Sprite2D/RestartButton
 @onready var lil_guy_animation = $"Lil Guy/AnimatedSprite2D"
@@ -38,12 +39,13 @@ func _ready() -> void:
 	restart_button.restart_requested.connect(_restart_game)
 
 	if player.has_signal("crashed"):
-		player.crashed.connect(_end_game)
+		player.crashed.connect(_on_player_crashed)
 
 	spawn_timer = Timer.new()
 	spawn_timer.one_shot = true
 	add_child(spawn_timer)
 	spawn_timer.timeout.connect(_spawn_bird)
+	spawn_timer.timeout.connect(_spawn_shield)
 	
 	# Let the animation play while the game is paused.
 	lil_guy.process_mode = Node.PROCESS_MODE_ALWAYS
@@ -77,11 +79,29 @@ func _start_game() -> void:
 
 	lil_guy_animation.play("intro")
 
+const SHIELD_SCENE: PackedScene = preload("res://scenes/shield.tscn")
+
+func _spawn_shield() -> void:
+	if game_over:
+		return
+
+	var shield := SHIELD_SCENE.instantiate() as Area2D
+	add_child(shield)
+
+	var origin: Vector2 = player_collision.global_position if is_instance_valid(player_collision) else player.global_position
+	shield.global_position = origin + Vector2(
+		200.0,
+		randf_range(-spawn_y_range, spawn_y_range)
+	)
+	shield.body_entered.connect(_on_shield_body_entered.bind(shield))
+
+
 func _spawn_bird() -> void:
 	if game_over:
 		return
 
 	var bird := OBSTACLE_SCENE.instantiate() as Area2D
+
 	add_child(bird)
 	
 	unpassed_birds.append(bird)
@@ -107,6 +127,19 @@ func _spawn_bird() -> void:
 func _on_bird_body_entered(body: Node2D) -> void:
 	if body == player and not game_over:
 		_end_game()
+
+func _on_shield_body_entered(body: Node2D, shield: Area2D) -> void:
+	if game_over or body != player:
+		return
+	if not is_instance_valid(shield) or shield.is_queued_for_deletion():
+		return
+
+	Global.add_lifetime(5)
+	shield.queue_free()
+
+func _on_player_crashed() -> void:
+	Global.lifetime_on_crash()
+	_end_game()
 
 func _process(_delta: float) -> void:
 	if not game_started or game_over:
