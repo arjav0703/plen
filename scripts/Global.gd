@@ -11,15 +11,27 @@ var game_started := false
 var score := 0
 signal score_changed(new_score: int)
 
-var lifetime: int = 0
-signal lifetime_changed(new_lifetime: int)
+var lifetime: float = 0.0
+signal lifetime_changed(new_lifetime: float)
 
-func add_lifetime(amount: int = 5) -> void:
+func lifetime_on_timer() -> void:
+	if lifetime > 0.0:
+		lifetime = maxf(0.0, lifetime - 0.1)
+		lifetime_changed.emit(lifetime)
+
+func _ready() -> void:
+	var lifetime_timer := Timer.new()
+	lifetime_timer.wait_time = 0.1
+	lifetime_timer.timeout.connect(lifetime_on_timer)
+	add_child(lifetime_timer)
+	lifetime_timer.start()
+
+func add_lifetime(amount: float = 5.0) -> void:
 	lifetime += amount
 	lifetime_changed.emit(lifetime)
 
 func lifetime_on_crash() -> void:
-	lifetime -= 5
+	lifetime -= 5.0
 	lifetime_changed.emit(lifetime)
 	
 
@@ -30,6 +42,10 @@ func add_score(amount: int = 1) -> void:
 func reset_score() -> void:
 	score = 0
 	score_changed.emit(score)
+
+func reset_lifetime() -> void:
+	lifetime = 0.0
+	lifetime_changed.emit(lifetime)
 
 var gametheme: GameTheme:
 	get:

@@ -25,8 +25,9 @@ var unpassed_birds: Array[Area2D] = []
 
 func _ready() -> void:
 	randomize()
-	
+
 	Global.reset_score()
+	Global.reset_lifetime()
 
 	welcome_ui.process_mode = Node.PROCESS_MODE_ALWAYS
 	game_over_ui.process_mode = Node.PROCESS_MODE_ALWAYS
