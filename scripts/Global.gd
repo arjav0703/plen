@@ -19,7 +19,7 @@ func add_lifetime(amount: int = 5) -> void:
 	lifetime_changed.emit(lifetime)
 
 func lifetime_on_crash() -> void:
-	lifetime = maxi(0, lifetime - 5)
+	lifetime -= 5
 	lifetime_changed.emit(lifetime)
 	
 

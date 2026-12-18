@@ -116,7 +116,7 @@ func _spawn_bird() -> void:
 	)
 
 	# Detect when this bird hits the player.
-	bird.body_entered.connect(_on_bird_body_entered)
+	bird.body_entered.connect(_on_bird_body_entered.bind(bird))
 
 	# Schedule the next bird.
 	spawn_timer.start(
@@ -124,8 +124,17 @@ func _spawn_bird() -> void:
 	)
 
 
-func _on_bird_body_entered(body: Node2D) -> void:
-	if body == player and not game_over:
+func _on_bird_body_entered(body: Node2D, bird: Area2D) -> void:
+	if body != player or game_over:
+		return
+	if not is_instance_valid(bird) or bird.is_queued_for_deletion():
+		return
+
+	unpassed_birds.erase(bird)
+	bird.queue_free()
+
+	Global.lifetime_on_crash()
+	if Global.lifetime < 0:
 		_end_game()
 
 func _on_shield_body_entered(body: Node2D, shield: Area2D) -> void:
@@ -138,7 +147,6 @@ func _on_shield_body_entered(body: Node2D, shield: Area2D) -> void:
 	shield.queue_free()
 
 func _on_player_crashed() -> void:
-	Global.lifetime_on_crash()
 	_end_game()
 
 func _process(_delta: float) -> void:
