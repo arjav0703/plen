@@ -18,6 +18,7 @@ const OBSTACLE_SCENE: PackedScene = preload("res://scenes/obstacle.tscn")
 var game_started = Global.game_started
 var intro_playing := false
 var spawn_timer: Timer
+var shield_spawn_timer: Timer
 var game_over := false
 
 var unpassed_birds: Array[Area2D] = []
@@ -46,7 +47,11 @@ func _ready() -> void:
 	spawn_timer.one_shot = true
 	add_child(spawn_timer)
 	spawn_timer.timeout.connect(_spawn_bird)
-	spawn_timer.timeout.connect(_spawn_shield)
+
+	shield_spawn_timer = Timer.new()
+	shield_spawn_timer.one_shot = true
+	add_child(shield_spawn_timer)
+	shield_spawn_timer.timeout.connect(_spawn_shield)
 	
 	# Let the animation play while the game is paused.
 	lil_guy.process_mode = Node.PROCESS_MODE_ALWAYS
@@ -70,6 +75,7 @@ func _on_lil_guy_animation_finished() -> void:
 
 	get_tree().paused = false
 	spawn_timer.start(1.0)
+	_schedule_next_shield_spawn()
 
 func _start_game() -> void:
 	if game_started or game_over or intro_playing:
@@ -81,9 +87,20 @@ func _start_game() -> void:
 	lil_guy_animation.play("intro")
 
 const SHIELD_SCENE: PackedScene = preload("res://scenes/shield.tscn")
+@export var min_shield_spawn_interval: float = 6.0
+@export var max_shield_spawn_interval: float = 14.0
+@export var shield_spawn_chance: float = 0.45
+
+func _schedule_next_shield_spawn() -> void:
+	if game_over:
+		return
+	shield_spawn_timer.start(randf_range(min_shield_spawn_interval, max_shield_spawn_interval))
 
 func _spawn_shield() -> void:
 	if game_over:
+		return
+	_schedule_next_shield_spawn()
+	if randf() > shield_spawn_chance:
 		return
 
 	var shield := SHIELD_SCENE.instantiate() as Area2D
@@ -134,8 +151,9 @@ func _on_bird_body_entered(body: Node2D, bird: Area2D) -> void:
 	unpassed_birds.erase(bird)
 	bird.queue_free()
 
-	Global.lifetime_on_crash()
-	if Global.lifetime < 0:
+	if Global.lifetime > 0.0:
+		Global.lifetime_on_crash()
+	else:
 		_end_game()
 
 
@@ -178,6 +196,8 @@ func _end_game() -> void:
 		return
 	game_over = true
 	spawn_timer.stop()
+	if is_instance_valid(shield_spawn_timer):
+		shield_spawn_timer.stop()
 
 	if player.has_method("crash"):
 		player.crash()
