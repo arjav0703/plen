@@ -138,6 +138,8 @@ func _on_bird_body_entered(body: Node2D, bird: Area2D) -> void:
 	if Global.lifetime < 0:
 		_end_game()
 
+
+
 func _on_shield_body_entered(body: Node2D, shield: Area2D) -> void:
 	if game_over or body != player:
 		return

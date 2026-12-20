@@ -19,6 +19,9 @@ func lifetime_on_timer() -> void:
 		lifetime = maxf(0.0, lifetime - 0.1)
 		lifetime_changed.emit(lifetime)
 
+
+var activation_sound := AudioStreamPlayer.new()
+
 func _ready() -> void:
 	var lifetime_timer := Timer.new()
 	lifetime_timer.wait_time = 0.1
@@ -26,12 +29,17 @@ func _ready() -> void:
 	add_child(lifetime_timer)
 	lifetime_timer.start()
 
+	add_child(activation_sound)
+	activation_sound.stream = preload("res://assets/sound/denielcz-click-463080.mp3")
+
+
 func add_lifetime(amount: float = 5.0) -> void:
+	activation_sound.play()
 	lifetime += amount
 	lifetime_changed.emit(lifetime)
 
 func lifetime_on_crash() -> void:
-	lifetime = maxf(0, lifetime - 5)
+	lifetime = 0
 	lifetime_changed.emit(lifetime)
 	
 
