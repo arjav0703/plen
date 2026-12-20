@@ -228,3 +228,7 @@ frame_progress = 0.31020796
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1013369318]
 position = Vector2(177, 272.00003)
 polygon = PackedVector2Array(-65, -16, -55, -34, 11, -18, 69, 1.9999695, 44, 12, -1, 19, -27, 25, -41, 18, -45, 14, -60, 14, -67, 15, -69, -6)
+
+[node name="Timer" type="Timer" parent="." unique_id=1845500905]
+wait_time = 0.1
+autostart = true

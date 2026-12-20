@@ -5,15 +5,23 @@ signal crashed
 @onready var fly_sprite = $"Fly Sprite"
 @onready var collision_polygon: CollisionPolygon2D = $CollisionPolygon2D
 
-const SPEED = 300
+@onready var speed_timer = $"Timer"
+
+const SPEED := 300
 const CRASH_FALL_SPEED = 420.0
 const CRASH_FALL_ACCEL = 900.0
 var is_crashed := false
+var stall_velocity := 100
 
 func _ready() -> void:
 	velocity.x = SPEED
 	fly_sprite.sprite_frames.set_animation_loop("crash", false)
 	fly_sprite.animation_finished.connect(_on_animation_finished)
+	
+	speed_timer.timeout.connect(increment_speed)
+
+func increment_speed() -> void:
+	stall_velocity += 10
 
 func _set_tilt(angle: float) -> void:
 	fly_sprite.rotation = angle
@@ -42,6 +50,7 @@ func _on_animation_finished() -> void:
 	if fly_sprite.animation == "crash":
 		fly_sprite.frame = fly_sprite.sprite_frames.get_frame_count("crash") - 1
 		fly_sprite.pause()
+
 
 func _physics_process(delta: float) -> void:
 	if is_crashed:
@@ -77,10 +86,11 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x += -1.5
 
-	if velocity.x < 100:
+	if velocity.x < stall_velocity:
 		velocity.y += 250
 		if velocity.x < 1:
 			velocity.x = 0
+	
 
 	move_and_slide()
 
