@@ -13,6 +13,9 @@ const CRASH_FALL_ACCEL = 900.0
 var is_crashed := false
 var stall_velocity := 100
 
+const TILT_SPEED = deg_to_rad(40)
+const MAX_TILT = deg_to_rad(30)
+
 func _ready() -> void:
 	velocity.x = SPEED
 	fly_sprite.sprite_frames.set_animation_loop("crash", false)
@@ -60,34 +63,29 @@ func _physics_process(delta: float) -> void:
 		move_and_slide()
 		return
 
-	var plen_rotation = PI / 8
-	if Input.is_action_pressed("ui_up"):
-		_set_tilt(-plen_rotation)
-	elif Input.is_action_pressed("ui_down"):
-		_set_tilt(plen_rotation)
-	else:
-		_set_tilt(0.0)
+	var plen_rotation = 0
+	var tilt_input := Input.get_axis("up", "down")
+	var tilt := clampf(fly_sprite.rotation + tilt_input * TILT_SPEED * delta, -MAX_TILT, MAX_TILT)
+	_set_tilt(tilt)
+	
+	velocity.y = sin(fly_sprite.rotation) * SPEED * 2
 
-	if Input.is_action_pressed("ui_right"):
+	if Input.is_action_pressed("right"):
 		fly_sprite.play("default")
 	else:
 		fly_sprite.stop()
 
-	var lift := Input.get_axis("ui_up", "ui_down")
-	if lift:
-		velocity.y = lift * SPEED
-	else:
-		velocity.y = move_toward(velocity.y, 0, SPEED)
 
-	if Input.is_action_pressed("ui_right"):
+	if Input.is_action_pressed("right"):
 		velocity.x += 7
-	elif Input.is_action_pressed("ui_left"):
+	elif Input.is_action_pressed("left"):
 		velocity.x += -10
 	else:
 		velocity.x += -1.5
 
 	if velocity.x < stall_velocity:
-		velocity.y += 250
+		velocity.y += 400
+		_set_tilt(move_toward(fly_sprite.rotation, MAX_TILT, TILT_SPEED * delta))
 		if velocity.x < 1:
 			velocity.x = 0
 	
