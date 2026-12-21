@@ -21,7 +21,7 @@ func _ready() -> void:
 	speed_timer.timeout.connect(increment_speed)
 
 func increment_speed() -> void:
-	stall_velocity += 10
+	stall_velocity += 2
 
 func _set_tilt(angle: float) -> void:
 	fly_sprite.rotation = angle
