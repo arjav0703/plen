@@ -202,7 +202,6 @@ size = Vector2(2300, 169)
 script = ExtResource("1_ycdy4")
 
 [node name="WelcomeUI" parent="." unique_id=1615274765 instance=ExtResource("2_efxa6")]
-visible = false
 
 [node name="GameOverUI" parent="." unique_id=1480075617 instance=ExtResource("3_efxa6")]
 visible = false
