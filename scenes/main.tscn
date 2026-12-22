@@ -1,34 +1,198 @@
 [gd_scene format=3 uid="uid://cjqo7gi1rd4mb"]
 
 [ext_resource type="Script" uid="uid://jdnem111ambv" path="res://scripts/main.gd" id="1_ycdy4"]
-[ext_resource type="Texture2D" uid="uid://noecytvl0osc" path="res://assets/lilguy1.png" id="2_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cwd56tvgfbuas" path="res://scenes/ui.tscn" id="2_efxa6"]
 [ext_resource type="PackedScene" uid="uid://rbqtevy36pa0" path="res://scenes/game_over_ui.tscn" id="3_efxa6"]
-[ext_resource type="Texture2D" uid="uid://dibrmxt3klt2y" path="res://assets/lilguy2.png" id="3_lquwl"]
-[ext_resource type="Texture2D" uid="uid://dqnajj468sd0h" path="res://assets/lilguy3.png" id="4_7mycd"]
+[ext_resource type="Texture2D" uid="uid://bp1no62a3nehn" path="res://assets/guyanimation/frame0000.png" id="5_0loja"]
 [ext_resource type="PackedScene" uid="uid://cfuk2mywfw2ja" path="res://scenes/background.tscn" id="5_efxa6"]
+[ext_resource type="Texture2D" uid="uid://gpwoq8ovtvel" path="res://assets/guyanimation/frame0001.png" id="6_ids8r"]
+[ext_resource type="Texture2D" uid="uid://caujpevd42xw2" path="res://assets/guyanimation/frame0002.png" id="7_dnhof"]
+[ext_resource type="Texture2D" uid="uid://c8w5rhc07deb1" path="res://assets/guyanimation/frame0003.png" id="8_1v6qk"]
 [ext_resource type="Script" uid="uid://rkpbnsr3a85s" path="res://scripts/lilguy_sprite.gd" id="8_dg77c"]
+[ext_resource type="Texture2D" uid="uid://bhlmfcvhuhsj2" path="res://assets/guyanimation/frame0004.png" id="9_augu2"]
 [ext_resource type="PackedScene" uid="uid://bhqjfy2f335fd" path="res://scenes/plen.tscn" id="10_efxa6"]
+[ext_resource type="Texture2D" uid="uid://dbncapmublcjg" path="res://assets/guyanimation/frame0005.png" id="10_tm6hj"]
+[ext_resource type="Texture2D" uid="uid://c5pk1g8ikked3" path="res://assets/guyanimation/frame0006.png" id="11_kf5aa"]
 [ext_resource type="Script" uid="uid://2xb8jnagawx0" path="res://scripts/ground.gd" id="12_dg77c"]
 [ext_resource type="Script" uid="uid://bcw3x253p0yue" path="res://scripts/score.gd" id="12_eb6dy"]
+[ext_resource type="Texture2D" uid="uid://cilvrflj0646s" path="res://assets/guyanimation/frame0007.png" id="12_t5ykj"]
 [ext_resource type="FontFile" uid="uid://d17lxg7x0mhcb" path="res://assets/PressStart2P-Regular.ttf" id="12_trceg"]
+[ext_resource type="Texture2D" uid="uid://cryofaedn0x2b" path="res://assets/guyanimation/frame0008.png" id="13_e755i"]
+[ext_resource type="Texture2D" uid="uid://c8o36v0ldawr1" path="res://assets/guyanimation/frame0009.png" id="14_ro3en"]
+[ext_resource type="Texture2D" uid="uid://ceoersonvra5q" path="res://assets/guyanimation/frame0010.png" id="15_od4ux"]
 [ext_resource type="AudioStream" uid="uid://bpkbrtc8xy3ei" path="res://assets/sound/mondamusic-retro-arcade-game-music-512837.mp3" id="16_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://dofoulo140yuq" path="res://assets/guyanimation/frame0011.png" id="16_xhfw6"]
+[ext_resource type="Texture2D" uid="uid://jbxfe0dlvdj" path="res://assets/guyanimation/frame0012.png" id="17_1epgm"]
+[ext_resource type="Texture2D" uid="uid://dhs6pmnkqny1x" path="res://assets/guyanimation/frame0013.png" id="18_152kg"]
+[ext_resource type="Texture2D" uid="uid://bs6ys5p84hl38" path="res://assets/guyanimation/frame0014.png" id="19_r4e17"]
+[ext_resource type="Texture2D" uid="uid://cwgjgtl3c7vou" path="res://assets/guyanimation/frame0015.png" id="20_y57op"]
+[ext_resource type="Texture2D" uid="uid://cey8h4pf55g8f" path="res://assets/guyanimation/frame0016.png" id="21_mlv25"]
+[ext_resource type="Texture2D" uid="uid://djompmv6k7xt5" path="res://assets/guyanimation/frame0017.png" id="22_a82wo"]
+[ext_resource type="Texture2D" uid="uid://d1w5lyjde8jjv" path="res://assets/guyanimation/frame0018.png" id="23_gdvew"]
+[ext_resource type="Texture2D" uid="uid://qywt54p20gfk" path="res://assets/guyanimation/frame0019.png" id="24_kjtvk"]
+[ext_resource type="Texture2D" uid="uid://8o1x7mmeibjn" path="res://assets/guyanimation/frame0020.png" id="25_xrs0c"]
+[ext_resource type="Texture2D" uid="uid://df8351h6xo1d0" path="res://assets/guyanimation/frame0021.png" id="26_xljpf"]
+[ext_resource type="Texture2D" uid="uid://cpk5gatrt8ijk" path="res://assets/guyanimation/frame0022.png" id="27_j4bwh"]
+[ext_resource type="Texture2D" uid="uid://bow0lh7jyputi" path="res://assets/guyanimation/frame0023.png" id="28_ksmap"]
+[ext_resource type="Texture2D" uid="uid://ccskbk70kplus" path="res://assets/guyanimation/frame0024.png" id="29_ygd8o"]
+[ext_resource type="Texture2D" uid="uid://dtfhg5tkj3nvm" path="res://assets/guyanimation/frame0025.png" id="30_2s0kr"]
+[ext_resource type="Texture2D" uid="uid://bd2lq5j70dfud" path="res://assets/guyanimation/frame0026.png" id="31_xaipn"]
+[ext_resource type="Texture2D" uid="uid://qxqmqf7j442m" path="res://assets/guyanimation/frame0027.png" id="32_ndrjj"]
+[ext_resource type="Texture2D" uid="uid://4a7gp1efeoqp" path="res://assets/guyanimation/frame0028.png" id="33_ih3m7"]
+[ext_resource type="Texture2D" uid="uid://cabbdrtrmkryj" path="res://assets/guyanimation/frame0029.png" id="34_11yus"]
+[ext_resource type="Texture2D" uid="uid://dj0a4by5jawrk" path="res://assets/guyanimation/frame0030.png" id="35_b6ruc"]
+[ext_resource type="Texture2D" uid="uid://673ianq7epml" path="res://assets/guyanimation/frame0031.png" id="36_155or"]
+[ext_resource type="Texture2D" uid="uid://b7yura0w2i6d5" path="res://assets/guyanimation/frame0032.png" id="37_vtx2l"]
+[ext_resource type="Texture2D" uid="uid://d35bqtuq2myx5" path="res://assets/guyanimation/frame0033.png" id="38_63lxy"]
+[ext_resource type="Texture2D" uid="uid://0auuwcgk3uxh" path="res://assets/guyanimation/frame0034.png" id="39_fjhjs"]
+[ext_resource type="Texture2D" uid="uid://fo7yhdlpeo7h" path="res://assets/guyanimation/frame0035.png" id="40_bfu41"]
+[ext_resource type="Texture2D" uid="uid://bjsctl6lmqou6" path="res://assets/guyanimation/frame0036.png" id="41_r4ag1"]
+[ext_resource type="Texture2D" uid="uid://dgv73siog0l1v" path="res://assets/guyanimation/frame0037.png" id="42_v0wtd"]
+[ext_resource type="Texture2D" uid="uid://ca2e4r0hml3vi" path="res://assets/guyanimation/frame0038.png" id="43_sgvw8"]
+[ext_resource type="Texture2D" uid="uid://dlmvswkdvaswj" path="res://assets/guyanimation/frame0039.png" id="44_6nfnn"]
+[ext_resource type="Texture2D" uid="uid://hs3w4upxej4u" path="res://assets/guyanimation/frame0040.png" id="45_4ue30"]
+[ext_resource type="Texture2D" uid="uid://bn3f3pk263iat" path="res://assets/guyanimation/frame0041.png" id="46_k42av"]
+[ext_resource type="Texture2D" uid="uid://b3e557xhtnj2l" path="res://assets/guyanimation/frame0042.png" id="47_gr8w0"]
+[ext_resource type="Texture2D" uid="uid://jo01gpqhlf6k" path="res://assets/guyanimation/frame0043.png" id="48_673bd"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_pq04u"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_1bvp3")
+"texture": ExtResource("5_0loja")
 }, {
 "duration": 1.0,
-"texture": ExtResource("3_lquwl")
+"texture": ExtResource("6_ids8r")
 }, {
 "duration": 1.0,
-"texture": ExtResource("4_7mycd")
+"texture": ExtResource("7_dnhof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_1v6qk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_augu2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_tm6hj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_kf5aa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_t5ykj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_e755i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ro3en")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_od4ux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_xhfw6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_1epgm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_152kg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_r4e17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_y57op")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_mlv25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_a82wo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_gdvew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_kjtvk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_xrs0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_xljpf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_j4bwh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ksmap")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_ygd8o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_2s0kr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_xaipn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_ndrjj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ih3m7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_11yus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_b6ruc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_155or")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_vtx2l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_63lxy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_fjhjs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_bfu41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_r4ag1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_v0wtd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_sgvw8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_6nfnn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_4ue30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_k42av")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_gr8w0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_673bd")
 }],
 "loop": 1,
 "name": &"intro",
-"speed": 3.0
+"speed": 120.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2bj2m"]
@@ -48,8 +212,8 @@ visible = false
 [node name="Lil Guy" type="CharacterBody2D" parent="." unique_id=1798979674]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Lil Guy" unique_id=1898739680]
-position = Vector2(164, 389)
-scale = Vector2(0.11027774, 0.11027774)
+position = Vector2(150, 407.5778)
+scale = Vector2(0.23611113, 0.23355038)
 sprite_frames = SubResource("SpriteFrames_pq04u")
 animation = &"intro"
 script = ExtResource("8_dg77c")
