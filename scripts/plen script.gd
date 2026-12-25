@@ -13,7 +13,7 @@ const CRASH_FALL_ACCEL = 900.0
 var is_crashed := false
 var stall_velocity := 100
 
-const TILT_SPEED = deg_to_rad(40)
+const TILT_SPEED = deg_to_rad(50)
 const MAX_TILT = deg_to_rad(30)
 
 func _ready() -> void:

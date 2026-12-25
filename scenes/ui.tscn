@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://bft7hj8njl0pr" path="res://scripts/button_2.gd" id="3_nltto"]
 [ext_resource type="Texture2D" uid="uid://cxpoasdqf1p3p" path="res://assets/skybtn.png" id="5_7dvkv"]
 [ext_resource type="Texture2D" uid="uid://d2s5del65u0io" path="res://assets/cyberpunk.png" id="5_n5ude"]
+[ext_resource type="Script" uid="uid://c3tmmnrbos8xn" path="res://scripts/plentext.gd" id="5_vdcm2"]
 [ext_resource type="Texture2D" uid="uid://dqgnaxjc5uxga" path="res://assets/cyberbtn.png" id="6_waa4j"]
 [ext_resource type="Script" uid="uid://cqeg5xgn2gbkd" path="res://scripts/cyberpunk_bg.gd" id="6_y4yjw"]
 [ext_resource type="Texture2D" uid="uid://0k6crs3cse3i" path="res://assets/startbtn.png" id="8_ok7cu"]
@@ -14,23 +15,19 @@
 [node name="WelcomeUI" type="CanvasLayer" unique_id=1615274765]
 script = ExtResource("1_m6e0p")
 
-[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2043576990]
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1514399952]
-layout_mode = 2
-
-[node name="Sprite2D" type="Sprite2D" parent="CenterContainer/VBoxContainer" unique_id=86586257]
-position = Vector2(561.60004, 188)
-scale = Vector2(0.7320001, 0.81600004)
-texture = ExtResource("2_27fn8")
-
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1469088975]
+visible = false
 position = Vector2(574, 325)
 scale = Vector2(0.19987641, 0.19987646)
 texture = ExtResource("5_n5ude")
 script = ExtResource("6_y4yjw")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1720189540]
+offset_left = -16.0
+offset_top = -21.0
+offset_right = 1181.0
+offset_bottom = 685.0
+color = Color(0, 0, 0, 0.16862746)
 
 [node name="Button" type="TextureButton" parent="." unique_id=1599337450]
 offset_left = 398.0
@@ -72,3 +69,10 @@ texture_normal = ExtResource("8_ok7cu")
 ignore_texture_size = true
 stretch_mode = 0
 script = ExtResource("9_ok7cu")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=86586257]
+texture_filter = 1
+position = Vector2(581.60004, 208)
+scale = Vector2(0.7320001, 0.81600004)
+texture = ExtResource("2_27fn8")
+script = ExtResource("5_vdcm2")
