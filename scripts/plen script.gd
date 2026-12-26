@@ -6,6 +6,10 @@ signal crashed
 @onready var collision_polygon: CollisionPolygon2D = $CollisionPolygon2D
 
 @onready var speed_timer = $"Timer"
+@onready var camera: Camera2D = $Camera2D
+
+# Highest point of the hitbox, relative to the CollisionPolygon2D node.
+var _hitbox_top_local := 0.0
 
 const SPEED := 300
 const CRASH_FALL_SPEED = 420.0
@@ -18,6 +22,8 @@ const MAX_TILT = deg_to_rad(30)
 
 func _ready() -> void:
 	velocity.x = SPEED
+	for point in collision_polygon.polygon:
+		_hitbox_top_local = minf(_hitbox_top_local, point.y)
 	fly_sprite.sprite_frames.set_animation_loop("crash", false)
 	fly_sprite.animation_finished.connect(_on_animation_finished)
 	
@@ -88,7 +94,11 @@ func _physics_process(delta: float) -> void:
 		_set_tilt(move_toward(fly_sprite.rotation, MAX_TILT, TILT_SPEED * delta))
 		if velocity.x < 1:
 			velocity.x = 0
-	
+
+	var view_top := camera.get_screen_center_position().y - get_viewport_rect().size.y / camera.zoom.y / 2.0
+	var plane_top := collision_polygon.global_position.y + _hitbox_top_local
+	if plane_top <= view_top and velocity.y < 0:
+		velocity.y = 0
 
 	move_and_slide()
 

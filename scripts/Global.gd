@@ -8,6 +8,17 @@ var _gametheme: GameTheme = GameTheme.SKY
 
 var game_started := false
 var settings_active := false
+var show_speed := false
+
+signal game_started_signal()
+
+signal speed_toggle()
+
+
+func toggle_speed() -> void:
+	show_speed = !show_speed
+	#print(show_speed)
+	speed_toggle.emit()
 
 var score := 0
 signal score_changed(new_score: int)

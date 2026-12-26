@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://1ofauqqb13nt" path="res://scenes/settings_ui.gd" id="1_b5ayt"]
 [ext_resource type="Texture2D" uid="uid://pbi86di60b4o" path="res://assets/settingsbg.png" id="2_8r1oi"]
 [ext_resource type="Theme" uid="uid://ctd8636hgptvu" path="res://scripts/mytheme.tres" id="3_gmdvq"]
+[ext_resource type="Script" uid="uid://d3dh0l51g1l5r" path="res://scripts/speed_toggle.gd" id="4_k6eqp"]
 
 [node name="Settings UI" type="CanvasLayer" unique_id=1145225652]
 script = ExtResource("1_b5ayt")
@@ -31,6 +32,7 @@ offset_bottom = 553.0
 [node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=1557314840]
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_constants/separation = 15
 
 [node name="RichTextLabel" type="RichTextLabel" parent="ScrollContainer/VBoxContainer" unique_id=600151293]
 layout_mode = 2
@@ -45,3 +47,19 @@ D -> Increase speed
 Note: you need to maintain a minimum speed to keep flying
 "
 fit_content = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=1432173856]
+layout_mode = 2
+
+[node name="Speedlabel" type="RichTextLabel" parent="ScrollContainer/VBoxContainer/HBoxContainer" unique_id=998409372]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("3_gmdvq")
+theme_override_font_sizes/normal_font_size = 30
+text = "Show speed
+"
+fit_content = true
+
+[node name="CheckButton" type="CheckButton" parent="ScrollContainer/VBoxContainer/HBoxContainer" unique_id=1545778975]
+layout_mode = 2
+script = ExtResource("4_k6eqp")

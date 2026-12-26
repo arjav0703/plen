@@ -15,6 +15,7 @@ const OBSTACLE_SCENE: PackedScene = preload("res://scenes/obstacle.tscn")
 
 @onready var welcome_ui: CanvasLayer = $WelcomeUI
 @onready var start_btn: TextureButton = $WelcomeUI/StartBtn
+@onready var hud_canvas: CanvasLayer = $"HUD canvas"
 var game_started = Global.game_started
 var intro_playing := false
 var spawn_timer: Timer
@@ -29,12 +30,15 @@ func _ready() -> void:
 
 	Global.reset_score()
 	Global.reset_lifetime()
+	Global.game_started = false
+	game_started = false
 
 	welcome_ui.process_mode = Node.PROCESS_MODE_ALWAYS
 	game_over_ui.process_mode = Node.PROCESS_MODE_ALWAYS
 
 	welcome_ui.show()
 	game_over_ui.hide()
+	hud_canvas.hide()
 
 	start_btn.start_requested.connect(_start_game)
 
@@ -72,6 +76,9 @@ func _on_lil_guy_animation_finished() -> void:
 
 	intro_playing = false
 	game_started = true
+	Global.game_started = true
+	hud_canvas.show()
+	Global.game_started_signal.emit()
 
 	get_tree().paused = false
 	spawn_timer.start(1.0)
@@ -83,6 +90,8 @@ func _start_game() -> void:
 
 	intro_playing = true
 	welcome_ui.hide()
+	# The settings button lives on the welcome screen, so close the panel too.
+	Global.settings_active = false
 
 	lil_guy_animation.play("intro")
 
@@ -178,7 +187,7 @@ func _process(_delta: float) -> void:
 		if not is_instance_valid(bird):
 			unpassed_birds.erase(bird)
 			continue
-		if player.global_position.x > bird.global_position.x:
+		if player_collision.global_position.x > bird.hitbox_right_x():
 			unpassed_birds.erase(bird)
 			Global.add_score(1)
 
@@ -195,6 +204,9 @@ func _end_game() -> void:
 	if game_over:
 		return
 	game_over = true
+	game_started = false
+	Global.game_started = false
+	hud_canvas.hide()
 	spawn_timer.stop()
 	if is_instance_valid(shield_spawn_timer):
 		shield_spawn_timer.stop()

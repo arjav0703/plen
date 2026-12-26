@@ -55,6 +55,7 @@
 [ext_resource type="Texture2D" uid="uid://bn3f3pk263iat" path="res://assets/guyanimation/frame0041.png" id="46_k42av"]
 [ext_resource type="Texture2D" uid="uid://b3e557xhtnj2l" path="res://assets/guyanimation/frame0042.png" id="47_gr8w0"]
 [ext_resource type="Texture2D" uid="uid://jo01gpqhlf6k" path="res://assets/guyanimation/frame0043.png" id="48_673bd"]
+[ext_resource type="Script" uid="uid://bkynud3l1enkt" path="res://scripts/speedcanvas.gd" id="55_dnhof"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_pq04u"]
 animations = [{
@@ -208,6 +209,7 @@ script = ExtResource("1_ycdy4")
 visible = false
 
 [node name="Background" parent="." unique_id=1148106030 instance=ExtResource("5_efxa6")]
+scroll_offset = Vector2(-23, 16)
 
 [node name="Lil Guy" type="CharacterBody2D" parent="." unique_id=1798979674]
 
@@ -244,18 +246,35 @@ position = Vector2(1012, -254)
 position = Vector2(-1, 589)
 shape = SubResource("RectangleShape2D_2bj2m")
 
-[node name="Score Canvas" type="CanvasLayer" parent="." unique_id=818863301]
+[node name="Settings UI" parent="." unique_id=1078348012 instance=ExtResource("2_ids8r")]
 visible = false
 
-[node name="Score label" type="RichTextLabel" parent="Score Canvas" unique_id=868316996]
-offset_left = 877.0
-offset_top = 17.0
-offset_right = 1122.0
-offset_bottom = 80.0
+[node name="HUD canvas" type="CanvasLayer" parent="." unique_id=818863301]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HUD canvas" unique_id=725194083]
+offset_left = 554.0
+offset_top = 25.0
+offset_right = 1354.0
+offset_bottom = 96.0
+mouse_filter = 2
+theme_override_constants/separation = 40
+
+[node name="Score label" type="RichTextLabel" parent="HUD canvas/HBoxContainer" unique_id=868316996]
+custom_minimum_size = Vector2(245, 63)
+layout_mode = 2
+mouse_filter = 2
 theme_override_fonts/normal_font = ExtResource("12_trceg")
 theme_override_font_sizes/normal_font_size = 27
 custom_effects = [null]
 script = ExtResource("12_eb6dy")
 
-[node name="Settings UI" parent="." unique_id=1078348012 instance=ExtResource("2_ids8r")]
-visible = false
+[node name="Speed" type="RichTextLabel" parent="HUD canvas/HBoxContainer" unique_id=125256794]
+custom_minimum_size = Vector2(245, 63)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("12_trceg")
+theme_override_font_sizes/normal_font_size = 27
+fit_content = true
+custom_effects = [null]
+script = ExtResource("55_dnhof")
