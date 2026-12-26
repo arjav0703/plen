@@ -34,7 +34,6 @@ offset_left = 398.0
 offset_top = 443.0
 offset_right = 540.0
 offset_bottom = 514.0
-action_mode = 0
 texture_normal = ExtResource("5_7dvkv")
 ignore_texture_size = true
 stretch_mode = 0
