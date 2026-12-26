@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://jdnem111ambv" path="res://scripts/main.gd" id="1_ycdy4"]
 [ext_resource type="PackedScene" uid="uid://cwd56tvgfbuas" path="res://scenes/ui.tscn" id="2_efxa6"]
+[ext_resource type="PackedScene" uid="uid://dryomctvykqhd" path="res://scenes/settings_ui.tscn" id="2_ids8r"]
 [ext_resource type="PackedScene" uid="uid://rbqtevy36pa0" path="res://scenes/game_over_ui.tscn" id="3_efxa6"]
 [ext_resource type="Texture2D" uid="uid://bp1no62a3nehn" path="res://assets/guyanimation/frame0000.png" id="5_0loja"]
 [ext_resource type="PackedScene" uid="uid://cfuk2mywfw2ja" path="res://scenes/background.tscn" id="5_efxa6"]
@@ -244,6 +245,7 @@ position = Vector2(-1, 589)
 shape = SubResource("RectangleShape2D_2bj2m")
 
 [node name="Score Canvas" type="CanvasLayer" parent="." unique_id=818863301]
+visible = false
 
 [node name="Score label" type="RichTextLabel" parent="Score Canvas" unique_id=868316996]
 offset_left = 877.0
@@ -254,3 +256,5 @@ theme_override_fonts/normal_font = ExtResource("12_trceg")
 theme_override_font_sizes/normal_font_size = 27
 custom_effects = [null]
 script = ExtResource("12_eb6dy")
+
+[node name="Settings UI" parent="." unique_id=1078348012 instance=ExtResource("2_ids8r")]

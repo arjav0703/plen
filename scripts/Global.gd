@@ -7,6 +7,7 @@ signal theme_changed(theme: GameTheme)
 var _gametheme: GameTheme = GameTheme.SKY
 
 var game_started := false
+var settings_active := false
 
 var score := 0
 signal score_changed(new_score: int)

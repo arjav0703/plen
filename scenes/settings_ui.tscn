@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dryomctvykqhd"]
+
+[ext_resource type="Script" uid="uid://1ofauqqb13nt" path="res://scenes/settings_ui.gd" id="1_b5ayt"]
+[ext_resource type="Texture2D" uid="uid://pbi86di60b4o" path="res://assets/settingsbg.png" id="2_8r1oi"]
+[ext_resource type="FontFile" uid="uid://d17lxg7x0mhcb" path="res://assets/PressStart2P-Regular.ttf" id="3_gmdvq"]
+
+[sub_resource type="Theme" id="Theme_2bj2m"]
+default_font = ExtResource("3_gmdvq")
+default_font_size = 40
+
+[node name="Settings UI" type="CanvasLayer" unique_id=1145225652]
+script = ExtResource("1_b5ayt")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=2038879210]
+position = Vector2(592, 321.49997)
+scale = Vector2(0.21762502, 0.18566667)
+texture = ExtResource("2_8r1oi")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1270064079]
+offset_left = 452.0
+offset_top = 79.0
+offset_right = 786.0
+offset_bottom = 163.0
+theme = SubResource("Theme_2bj2m")
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+text = "Settings"
