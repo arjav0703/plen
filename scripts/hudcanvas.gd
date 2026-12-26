@@ -4,7 +4,7 @@ extends RichTextLabel
 
 
 func _ready() -> void:
-	Global.speed_toggle.connect(_update_visibility)
+	Global.hud_toggle.connect(_update_visibility)
 	#Global.game_started_signal.connect(_update_visibility)
 	_update_visibility()
 
@@ -13,7 +13,7 @@ func _process(_delta: float) -> void:
 		_update_text()
 
 func _update_visibility() -> void:
-	visible = Global.show_speed
+	visible = Global.show_hud
 	if visible and is_instance_valid(player):
 		_update_text()
 

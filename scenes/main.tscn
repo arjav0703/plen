@@ -55,7 +55,7 @@
 [ext_resource type="Texture2D" uid="uid://bn3f3pk263iat" path="res://assets/guyanimation/frame0041.png" id="46_k42av"]
 [ext_resource type="Texture2D" uid="uid://b3e557xhtnj2l" path="res://assets/guyanimation/frame0042.png" id="47_gr8w0"]
 [ext_resource type="Texture2D" uid="uid://jo01gpqhlf6k" path="res://assets/guyanimation/frame0043.png" id="48_673bd"]
-[ext_resource type="Script" uid="uid://bkynud3l1enkt" path="res://scripts/speedcanvas.gd" id="55_dnhof"]
+[ext_resource type="Script" uid="uid://bkynud3l1enkt" path="res://scripts/hudcanvas.gd" id="55_dnhof"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_pq04u"]
 animations = [{
@@ -250,6 +250,7 @@ shape = SubResource("RectangleShape2D_2bj2m")
 visible = false
 
 [node name="HUD canvas" type="CanvasLayer" parent="." unique_id=818863301]
+visible = false
 
 [node name="HBoxContainer" type="HBoxContainer" parent="HUD canvas" unique_id=725194083]
 offset_left = 554.0
