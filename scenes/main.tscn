@@ -258,3 +258,4 @@ custom_effects = [null]
 script = ExtResource("12_eb6dy")
 
 [node name="Settings UI" parent="." unique_id=1078348012 instance=ExtResource("2_ids8r")]
+visible = false
