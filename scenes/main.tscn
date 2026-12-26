@@ -56,6 +56,7 @@
 [ext_resource type="Texture2D" uid="uid://b3e557xhtnj2l" path="res://assets/guyanimation/frame0042.png" id="47_gr8w0"]
 [ext_resource type="Texture2D" uid="uid://jo01gpqhlf6k" path="res://assets/guyanimation/frame0043.png" id="48_673bd"]
 [ext_resource type="Script" uid="uid://bkynud3l1enkt" path="res://scripts/hudcanvas.gd" id="55_dnhof"]
+[ext_resource type="Script" uid="uid://c21ccqijyjshj" path="res://scripts/pause_handler.gd" id="57_1v6qk"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_pq04u"]
 animations = [{
@@ -280,3 +281,6 @@ bbcode_enabled = true
 fit_content = true
 custom_effects = [null]
 script = ExtResource("55_dnhof")
+
+[node name="Node" type="Node" parent="." unique_id=6031580]
+script = ExtResource("57_1v6qk")
