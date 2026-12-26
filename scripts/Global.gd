@@ -14,7 +14,6 @@ signal game_started_signal()
 
 signal hud_toggle()
 
-
 func toggle_hud() -> void:
 	show_hud = !show_hud
 	#print(show_speed)

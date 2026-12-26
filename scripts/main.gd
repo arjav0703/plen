@@ -183,6 +183,9 @@ func _process(_delta: float) -> void:
 	if not game_started or game_over:
 		return
 		
+	if Input.is_action_pressed("esc"):
+		get_tree().paused = !get_tree().paused
+		
 	for bird in unpassed_birds.duplicate():
 		if not is_instance_valid(bird):
 			unpassed_birds.erase(bird)
