@@ -96,9 +96,9 @@ func _start_game() -> void:
 	lil_guy_animation.play("intro")
 
 const SHIELD_SCENE: PackedScene = preload("res://scenes/shield.tscn")
-@export var min_shield_spawn_interval: float = 6.0
-@export var max_shield_spawn_interval: float = 14.0
-@export var shield_spawn_chance: float = 0.45
+@export var min_shield_spawn_interval: float = 4.0
+@export var max_shield_spawn_interval: float = 10.0
+@export var shield_spawn_chance: float = 0.70
 
 func _schedule_next_shield_spawn() -> void:
 	if game_over:
