@@ -21,8 +21,8 @@ func _update_text() -> void:
 	var speed: float = player.velocity.x
 	var stall_speed: float = player.stall_velocity
 	if speed > (stall_speed + 100):
-		text = "[color=green] Speed: %d [/color]" % int(speed)
+		text = "[color=green] Speed: %d [/color]" % int(speed/10)
 	elif speed > (stall_speed + 50):
-		text = "[color=yellow] Speed: %d [/color]" % int(speed)
+		text = "[color=yellow] Speed: %d [/color]" % int(speed/10)
 	else:
-		text = "[color=red] Speed: %d [/color]" % int(speed)
+		text = "[color=red] Speed: %d [/color]" % int(speed/10)
