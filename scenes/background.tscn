@@ -7,7 +7,7 @@
 
 [node name="Background" type="Parallax2D" unique_id=1148106030]
 scroll_scale = Vector2(0.5, 1)
-repeat_size = Vector2(1156, 0)
+repeat_size = Vector2(1920, 0)
 repeat_times = 2
 script = ExtResource("1_xehqc")
 
@@ -17,7 +17,7 @@ scale = Vector2(0.25152177, 0.26907632)
 texture = ExtResource("3_xehqc")
 
 [node name="Sky" type="Sprite2D" parent="." unique_id=761768509]
-position = Vector2(575, 328)
-scale = Vector2(0.3623611, 0.36722225)
+position = Vector2(957.6111, 538.75)
+scale = Vector2(0.601493, 0.60138893)
 texture = ExtResource("1_gr5xt")
 script = ExtResource("4_splo0")

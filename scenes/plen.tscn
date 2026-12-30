@@ -195,7 +195,7 @@ animations = [{
 script = ExtResource("1_siear")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1846223010]
-position = Vector2(578, 319)
+position = Vector2(959, 553)
 limit_enabled = false
 position_smoothing_enabled = true
 position_smoothing_speed = 2.0
@@ -203,30 +203,34 @@ rotation_smoothing_enabled = true
 script = ExtResource("2_ibpl4")
 
 [node name="Wind Sound" type="AudioStreamPlayer2D" parent="." unique_id=1153173618]
+position = Vector2(381, 234)
 stream = ExtResource("7_i5aha")
 autoplay = true
 
 [node name="Crash Sound" type="AudioStreamPlayer2D" parent="." unique_id=377031082]
+position = Vector2(381, 234)
 stream = ExtResource("46_ykl3r")
 
 [node name="Over Sound" type="AudioStreamPlayer2D" parent="." unique_id=1172810527]
+position = Vector2(381, 234)
 stream = ExtResource("47_jaifw")
 volume_db = 6.804
 
 [node name="Shield Sprite" type="Sprite2D" parent="." unique_id=742222293]
-position = Vector2(171, 266.00003)
-scale = Vector2(0.27014923, 0.27462685)
+position = Vector2(363.474, 533.8786)
+scale = Vector2(0.40522394, 0.3880597)
 script = ExtResource("6_fgvol")
 
 [node name="Fly Sprite" type="AnimatedSprite2D" parent="." unique_id=1816230469]
-position = Vector2(177, 272.00003)
-scale = Vector2(0.08847222, 0.071248844)
+position = Vector2(354.2995, 553.658)
+scale = Vector2(0.12188946, 0.09816057)
 sprite_frames = SubResource("SpriteFrames_2bj2m")
 animation = &"crash"
 frame_progress = 0.31020796
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1013369318]
-position = Vector2(177, 272.00003)
+position = Vector2(354, 556.1797)
+scale = Vector2(1.4492753, 1.318756)
 polygon = PackedVector2Array(-65, -16, -55, -34, 11, -18, 69, 1.9999695, 44, 12, -1, 19, -27, 25, -41, 18, -45, 14, -60, 14, -67, 15, -69, -6)
 
 [node name="Timer" type="Timer" parent="." unique_id=1845500905]

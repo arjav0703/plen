@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://dqgnaxjc5uxga" path="res://assets/cyberbtn.png" id="6_waa4j"]
 [ext_resource type="Script" uid="uid://cqeg5xgn2gbkd" path="res://scripts/cyberpunk_bg.gd" id="6_y4yjw"]
 [ext_resource type="Texture2D" uid="uid://0k6crs3cse3i" path="res://assets/startbtn.png" id="8_ok7cu"]
+[ext_resource type="Theme" uid="uid://ctd8636hgptvu" path="res://scripts/mytheme.tres" id="8_qsv74"]
 [ext_resource type="Script" uid="uid://cykay88yaj5mt" path="res://scripts/startbtn.gd" id="9_ok7cu"]
 [ext_resource type="Texture2D" uid="uid://dc6610m0tjnq0" path="res://assets/settingicon.png" id="10_6rmj2"]
 [ext_resource type="Script" uid="uid://daibog217poyl" path="res://scripts/settings_button.gd" id="11_setbtn"]
@@ -19,63 +20,65 @@ script = ExtResource("1_m6e0p")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1469088975]
 visible = false
-position = Vector2(574, 325)
-scale = Vector2(0.19987641, 0.19987646)
+position = Vector2(964.50006, 552.5)
+scale = Vector2(0.32224083, 0.34692615)
 texture = ExtResource("5_n5ude")
 script = ExtResource("6_y4yjw")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1720189540]
 offset_left = -16.0
 offset_top = -21.0
-offset_right = 1181.0
-offset_bottom = 685.0
+offset_right = 1953.0
+offset_bottom = 1140.0
 color = Color(0, 0, 0, 0.16862746)
 
 [node name="Button" type="TextureButton" parent="." unique_id=1599337450]
-offset_left = 398.0
-offset_top = 443.0
-offset_right = 540.0
-offset_bottom = 514.0
+offset_left = 736.0
+offset_top = 690.0
+offset_right = 943.0001
+offset_bottom = 802.50006
 texture_normal = ExtResource("5_7dvkv")
 ignore_texture_size = true
 stretch_mode = 0
 script = ExtResource("2_nltto")
 
 [node name="Button2" type="TextureButton" parent="." unique_id=2016660055]
-offset_left = 635.0
-offset_top = 443.0
-offset_right = 771.7059
-offset_bottom = 513.0
+offset_left = 1071.0
+offset_top = 685.0
+offset_right = 1296.0
+offset_bottom = 802.0
 texture_normal = ExtResource("6_waa4j")
 ignore_texture_size = true
 stretch_mode = 0
 script = ExtResource("3_nltto")
 
 [node name="Label" type="Label" parent="." unique_id=1232209513]
-offset_left = 378.0
-offset_top = 356.0
-offset_right = 794.6666
-offset_bottom = 431.0
+offset_left = 554.0
+offset_top = 549.0
+offset_right = 1464.0
+offset_bottom = 660.0
+theme = ExtResource("8_qsv74")
+theme_override_font_sizes/font_size = 30
 text = "Use arrow keys to navigate
 
 Pick Your Theme"
 horizontal_alignment = 1
 
 [node name="StartBtn" type="TextureButton" parent="." unique_id=1600699689]
-offset_left = 520.0
-offset_top = 535.0
-offset_right = 663.2558
-offset_bottom = 612.0
+offset_left = 894.0
+offset_top = 840.0
+offset_right = 1104.0
+offset_bottom = 967.0
 texture_normal = ExtResource("8_ok7cu")
 ignore_texture_size = true
 stretch_mode = 0
 script = ExtResource("9_ok7cu")
 
 [node name="Settings Button" type="TextureButton" parent="." unique_id=2008198106]
-offset_left = 1038.0
+offset_left = 1764.6996
 offset_top = 32.0
-offset_right = 1116.2559
-offset_bottom = 106.0
+offset_right = 1885.2559
+offset_bottom = 146.0
 texture_normal = ExtResource("10_6rmj2")
 ignore_texture_size = true
 stretch_mode = 0
@@ -83,7 +86,7 @@ script = ExtResource("11_setbtn")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=86586257]
 texture_filter = 1
-position = Vector2(581.60004, 208)
-scale = Vector2(0.7320001, 0.81600004)
+position = Vector2(1020.00006, 230.00003)
+scale = Vector2(1.2855222, 1.3495001)
 texture = ExtResource("2_27fn8")
 script = ExtResource("5_vdcm2")

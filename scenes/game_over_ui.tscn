@@ -17,8 +17,10 @@ color = Color(0.45706457, 0.16670465, 0.2448855, 0.57254905)
 
 [node name="CenterContainer" type="CenterContainer" parent="DimBackground" unique_id=1146377627]
 layout_mode = 0
-offset_right = 1154.0
-offset_bottom = 651.0
+offset_left = 237.0
+offset_top = 234.0
+offset_right = 1391.0
+offset_bottom = 885.0
 
 [node name="PanelContainer" type="PanelContainer" parent="DimBackground/CenterContainer" unique_id=138770349]
 layout_mode = 2
@@ -27,8 +29,8 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="DimBackground/CenterContainer/PanelContainer/VBoxContainer" unique_id=1989427557]
-position = Vector2(7.999962, -103)
-scale = Vector2(0.9239999, 0.894)
+position = Vector2(136.00003, -79.999985)
+scale = Vector2(1.248, 1.2835)
 texture = ExtResource("1_lk38d")
 
 [node name="RestartButton" type="TextureButton" parent="DimBackground/CenterContainer/PanelContainer/VBoxContainer/Sprite2D" unique_id=1721917223]

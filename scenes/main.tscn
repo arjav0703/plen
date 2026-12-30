@@ -55,6 +55,7 @@
 [ext_resource type="Texture2D" uid="uid://bn3f3pk263iat" path="res://assets/guyanimation/frame0041.png" id="46_k42av"]
 [ext_resource type="Texture2D" uid="uid://b3e557xhtnj2l" path="res://assets/guyanimation/frame0042.png" id="47_gr8w0"]
 [ext_resource type="Texture2D" uid="uid://jo01gpqhlf6k" path="res://assets/guyanimation/frame0043.png" id="48_673bd"]
+[ext_resource type="Texture2D" uid="uid://btg2y3u5ke2ae" path="res://assets/ground.png" id="52_augu2"]
 [ext_resource type="Script" uid="uid://bkynud3l1enkt" path="res://scripts/hudcanvas.gd" id="55_dnhof"]
 [ext_resource type="Script" uid="uid://c21ccqijyjshj" path="res://scripts/pause_handler.gd" id="57_1v6qk"]
 
@@ -199,7 +200,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2bj2m"]
-size = Vector2(2300, 169)
+size = Vector2(2154.25, 201.5)
 
 [node name="Node" type="Node2D" unique_id=1109718483]
 script = ExtResource("1_ycdy4")
@@ -215,8 +216,8 @@ scroll_offset = Vector2(-23, 16)
 [node name="Lil Guy" type="CharacterBody2D" parent="." unique_id=1798979674]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Lil Guy" unique_id=1898739680]
-position = Vector2(150, 407.5778)
-scale = Vector2(0.23611113, 0.23355038)
+position = Vector2(284, 740)
+scale = Vector2(0.36111116, 0.34138462)
 sprite_frames = SubResource("SpriteFrames_pq04u")
 animation = &"intro"
 script = ExtResource("8_dg77c")
@@ -232,19 +233,20 @@ autoplay = true
 [node name="Ground" type="Parallax2D" parent="." unique_id=635237511]
 scroll_scale = Vector2(1.3, 1)
 scroll_offset = Vector2(1292, 254)
-repeat_size = Vector2(1152, 0)
+repeat_size = Vector2(1080, 0)
 repeat_times = 2
 
 [node name="Ground" type="Sprite2D" parent="Ground" unique_id=1050794984]
-position = Vector2(1588.0001, 79.999985)
-scale = Vector2(0.36109376, 0.35979164)
+position = Vector2(1777.9999, 368.50003)
+scale = Vector2(1.121875, 0.5338889)
+texture = ExtResource("52_augu2")
 script = ExtResource("12_dg77c")
 
 [node name="Ground collision" type="StaticBody2D" parent="Ground" unique_id=740519645]
 position = Vector2(1012, -254)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Ground/Ground collision" unique_id=1202651736]
-position = Vector2(-1, 589)
+position = Vector2(872, 972)
 shape = SubResource("RectangleShape2D_2bj2m")
 
 [node name="Settings UI" parent="." unique_id=1078348012 instance=ExtResource("2_ids8r")]
